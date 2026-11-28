@@ -1,10 +1,20 @@
 date: '2026-11-28'
-generated_at: 2026-11-28 20:06 UTC
+generated_at: 2026-11-28 22:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
+    title: Gmail "Send as" ends January 2027
+    score: 142
+    comment_cnt: 98
+    comment_url: https://news.ycombinator.com/item?id=50681509
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/
     title: Google will soon share Android developers' addresses publicly
     score: 110
