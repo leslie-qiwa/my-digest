@@ -1,10 +1,20 @@
 date: '2026-11-29'
-generated_at: 2026-11-29 02:05 UTC
+generated_at: 2026-11-29 04:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blog.jsbarretto.com/post/understanding
+    title: The importance of understanding what the fuck is going on
+    score: 185
+    comment_cnt: 105
+    comment_url: https://news.ycombinator.com/item?id=50682381
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://en.zona.media/article/2026/11/23/rosstat_leaked
     title: Leaked Rosstat data reveals 500k Russian war dead
     score: 108
