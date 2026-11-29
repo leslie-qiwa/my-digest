@@ -1,0 +1,17 @@
+date: '2026-11-29'
+generated_at: 2026-11-29 00:06 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/
+    title: '"This message has been on the screen for almost two hours now."'
+    score: 60
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50680841
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
