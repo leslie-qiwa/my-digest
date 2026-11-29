@@ -1,10 +1,21 @@
 date: '2026-11-29'
-generated_at: 2026-11-29 04:05 UTC
+generated_at: 2026-11-29 12:06 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://adamgreenough.net/blog/wordpress-php-versions/
+    title: 'Elephant in the Server Room: >50% of WordPress Sites Run PHP That''s EOL
+      by Jan'
+    score: 164
+    comment_cnt: 67
+    comment_url: https://news.ycombinator.com/item?id=50683972
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.jsbarretto.com/post/understanding
     title: The importance of understanding what the fuck is going on
     score: 185
