@@ -1,10 +1,30 @@
 date: '2026-11-29'
-generated_at: 2026-11-29 14:03 UTC
+generated_at: 2026-11-29 16:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://arxiv.org/abs/2609.37693
+    title: FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have
+    score: 166
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50685643
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: http://telecom.csail.mit.edu/judy-sammel.html
+    title: Get a Cable Modem Go to Jail (1999)
+    score: 115
+    comment_cnt: 63
+    comment_url: https://news.ycombinator.com/item?id=50686078
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/google-antigravity/antigravity-cli/issues/1890
     title: Google Antigravity ACP using "custom-agent" consumes 4x quota per token
     score: 218
