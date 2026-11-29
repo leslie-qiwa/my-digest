@@ -1,10 +1,60 @@
 date: '2026-11-29'
-generated_at: 2026-11-29 18:02 UTC
+generated_at: 2026-11-29 20:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/
+    title: Why I can't sell you a €1 email inbox
+    score: 200
+    comment_cnt: 69
+    comment_url: https://news.ycombinator.com/item?id=50690685
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/abedegno/borland-reborn
+    title: Borland's DOS compilers, rebuilt from their own binaries
+    score: 162
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=50687448
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://arxiv.org/abs/2611.27425
+    title: 'TrojanMaxxing: One-shotting VLM backdoors with weight-space programming'
+    score: 143
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50689903
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias
+    title: Perplexity and Cloudflare decision models carry China bias
+    score: 99
+    comment_cnt: 83
+    comment_url: https://news.ycombinator.com/item?id=50688934
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://idw-online.de/en/news881452
+    title: Microplastics in Household Dust
+    score: 49
+    comment_cnt: 73
+    comment_url: https://news.ycombinator.com/item?id=50690267
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/
     title: Your family should have a shared two-factor authentication code
     score: 196
