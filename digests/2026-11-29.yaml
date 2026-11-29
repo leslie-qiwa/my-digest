@@ -1,10 +1,70 @@
 date: '2026-11-29'
-generated_at: 2026-11-29 20:02 UTC
+generated_at: 2026-11-29 22:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/
+    title: Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege
+    score: 241
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=50689389
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://bencane.com/posts/2026-11-25-failover-often/
+    title: If you want failover to work well, use it often
+    score: 206
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50689816
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://ailately.com/articles/chip-smuggling-route-to-china
+    title: Four federal cases trace $974M in Nvidia chips and servers to China
+    score: 124
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50690625
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://twitter.com/AndrewCurran_/status/2127127873802911864
+    title: Anthropic has made a major breakthrough in theoretical cryptanalysis
+    score: 88
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50691466
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://danilafe.com/blog/verifiable_language/
+    title: So you want to build a mainstream formally verifiable language
+    score: 78
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=50687017
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.writingruxandrabio.com/p/building-an-unpopular-world
+    title: Building an Unpopular World
+    score: 46
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50689977
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/
     title: Why I can't sell you a €1 email inbox
     score: 200
