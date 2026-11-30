@@ -1,10 +1,70 @@
 date: '2026-11-30'
-generated_at: 2026-11-30 16:03 UTC
+generated_at: 2026-11-30 18:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://rtfeldman.com/roc-0.1.0
+    title: Roc version 0.1.0, eight years in the making
+    score: 316
+    comment_cnt: 61
+    comment_url: https://news.ycombinator.com/item?id=50698834
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/
+    title: Cyanobacterium can adapt to simulated Martian conditions
+    score: 140
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50693623
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://boristane.com/blog/self-improving-software-is-inevitable/
+    title: Self-improving software is inevitable
+    score: 62
+    comment_cnt: 59
+    comment_url: https://news.ycombinator.com/item?id=50701110
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct
+    title: Tech Lost Its Dream Job Status
+    score: 57
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=50702056
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns
+    title: Anthropic is pausing the release of advanced AI models to improve safety
+    score: 35
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50702803
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what
+    title: Americans Don't Like Being Told What to Think
+    score: 33
+    comment_cnt: 91
+    comment_url: https://news.ycombinator.com/item?id=50701963
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://weights-as-code.pages.dev/
     title: I built an LLM where Gemini 4 wrote the initial weights as code (97% of
       bytes)
