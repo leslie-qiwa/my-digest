@@ -1,10 +1,20 @@
 date: '2026-11-30'
-generated_at: 2026-11-30 02:03 UTC
+generated_at: 2026-11-30 04:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://ache.one/notes/the-us-lock-of-the-web
+    title: 'The US Lock of the Web: Let''s Talk about Let''s Encrypt'
+    score: 66
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50693812
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
     title: Claude and I found a dwarf planet candidate
     score: 125
