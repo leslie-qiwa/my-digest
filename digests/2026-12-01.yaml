@@ -1,10 +1,71 @@
 date: '2026-12-01'
-generated_at: 2026-12-01 16:02 UTC
+generated_at: 2026-12-01 18:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blog.cloudflare.com/open-clairic/
+    title: Cloudflare Clairic System One Extraction Models Are Now Open-Weight
+    score: 262
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50710269
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.argmin.net/p/cryptopocalypse
+    title: Cryptopocalypse
+    score: 188
+    comment_cnt: 91
+    comment_url: https://news.ycombinator.com/item?id=50716305
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://hugo0.com/micromorts
+    title: Micromorts – visualizing your chances of dying doing everyday activities
+    score: 175
+    comment_cnt: 84
+    comment_url: https://news.ycombinator.com/item?id=50715275
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/
+    title: Anthropic suspended us in the most critical time of the year
+    score: 154
+    comment_cnt: 120
+    comment_url: https://news.ycombinator.com/item?id=50716345
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html
+    title: Cause of FAA systems failure that grounded flights identified, contractor
+      says
+    score: 108
+    comment_cnt: 96
+    comment_url: https://news.ycombinator.com/item?id=50710127
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://worksinprogress.co/issue/why-is-pop-culture-dying/
+    title: Why is pop culture dying?
+    score: 58
+    comment_cnt: 87
+    comment_url: https://news.ycombinator.com/item?id=50716586
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://adam.ci/train/goals-do-not-work/
     title: Goals don't work. Rely on your values
     score: 189
