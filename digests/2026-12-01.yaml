@@ -1,10 +1,40 @@
 date: '2026-12-01'
-generated_at: 2026-12-01 18:03 UTC
+generated_at: 2026-12-01 20:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+    title: 'Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses'
+    score: 231
+    comment_cnt: 97
+    comment_url: https://news.ycombinator.com/item?id=50717029
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.aboutamazon.com/amazon-ergo
+    title: 'Amazon Ergo: A fast, cost-effective open-weights model'
+    score: 186
+    comment_cnt: 107
+    comment_url: https://news.ycombinator.com/item?id=50718402
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://deadline.com/2026/12/michael-caine-dead-2-1237237066/
+    title: Michael Caine has died
+    score: 87
+    comment_cnt: 74
+    comment_url: https://news.ycombinator.com/item?id=50717648
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.cloudflare.com/open-clairic/
     title: Cloudflare Clairic System One Extraction Models Are Now Open-Weight
     score: 262
