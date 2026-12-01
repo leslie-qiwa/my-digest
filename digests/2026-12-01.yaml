@@ -1,10 +1,30 @@
 date: '2026-12-01'
-generated_at: 2026-12-01 20:02 UTC
+generated_at: 2026-12-01 22:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://astral.sh/blog/ty-1.0
+    title: 'Ty 1.0: Fast Python type checker and language server'
+    score: 310
+    comment_cnt: 74
+    comment_url: https://news.ycombinator.com/item?id=50717444
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50716606
+    title: 'Ask HN: Who is hiring? (December 2026)'
+    score: 29
+    comment_cnt: 83
+    comment_url: https://news.ycombinator.com/item?id=50716606
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.requesty.ai/blog/claude-5-minute-prompt-cache
     title: 'Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses'
     score: 231
