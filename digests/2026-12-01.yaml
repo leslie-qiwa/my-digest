@@ -1,10 +1,31 @@
 date: '2026-12-01'
-generated_at: 2026-12-01 14:02 UTC
+generated_at: 2026-12-01 16:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://adam.ci/train/goals-do-not-work/
+    title: Goals don't work. Rely on your values
+    score: 189
+    comment_cnt: 73
+    comment_url: https://news.ycombinator.com/item?id=50713342
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/
+    title: Fake Meta Ads Manager apps passed App Store review; two ran as Apple's
+      top ad
+    score: 182
+    comment_cnt: 78
+    comment_url: https://news.ycombinator.com/item?id=50714812
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html
     title: 'Squashfs: Fix a lot of AI issues and AI style issues'
     score: 128
