@@ -1,10 +1,41 @@
 date: '2026-12-01'
-generated_at: 2026-12-01 04:02 UTC
+generated_at: 2026-12-01 06:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://cirg.org/statements/1/
+    title: Initial Assessment of Anthropic's Findings on Lattice Cryptography
+    score: 472
+    comment_cnt: 273
+    comment_url: https://news.ycombinator.com/item?id=50707834
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://devicedaw.github.io/
+    title: 'Show HN: Device, a free open-source DAW for Mac, Windows and Linux'
+    score: 130
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50704595
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia
+    title: Red heads are linked to a mutation that makes them resistant to anesthesia
+      (2024)
+    score: 92
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=50709211
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://usb2shell.com/
     title: 'Usb2shell: Root on Linux from a USB Plug-In'
     score: 157
