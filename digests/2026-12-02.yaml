@@ -1,10 +1,40 @@
 date: '2026-12-02'
-generated_at: 2026-12-02 20:04 UTC
+generated_at: 2026-12-02 22:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://words.filippo.io/nsa-advisory/
+    title: What to Make of the NSA Advisory
+    score: 283
+    comment_cnt: 89
+    comment_url: https://news.ycombinator.com/item?id=50734452
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.dwarkesh.com/p/no-internal-external-gap
+    title: Anthropic and OpenAI should release their secret internal models
+    score: 240
+    comment_cnt: 82
+    comment_url: https://news.ycombinator.com/item?id=50735572
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://8e9f.github.io/amber_eye/
+    title: 'Amber Eye: a Slay the Spire engine approaching top-level play'
+    score: 123
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=50733552
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://marcarea.com/weblog/2026/11/04/ai-and-me
     title: The end of freelance web development
     score: 141
