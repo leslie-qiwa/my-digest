@@ -1,0 +1,57 @@
+date: '2026-12-02'
+generated_at: 2026-12-02 02:04 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html
+    title: Warren Buffett has died
+    score: 1054
+    comment_cnt: 404
+    comment_url: https://news.ycombinator.com/item?id=50722317
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://atproto.com/blog/the-spaces-public-beta-is-now-live
+    title: ATProto's private data protocol is now in beta
+    score: 232
+    comment_cnt: 99
+    comment_url: https://news.ycombinator.com/item?id=50719485
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://blog.dera.page/posts/gta-6-weaponization-of-copyright/
+    title: GTA 6 and the weaponization of copyright
+    score: 208
+    comment_cnt: 169
+    comment_url: https://news.ycombinator.com/item?id=50720975
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://sharamp.com/personal/moat/
+    title: The Moat Is Sinking
+    score: 70
+    comment_cnt: 82
+    comment_url: https://news.ycombinator.com/item?id=50721809
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots
+    title: How to dehumanize AI chatbots
+    score: 20
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50721908
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
