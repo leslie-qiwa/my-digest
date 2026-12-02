@@ -1,10 +1,41 @@
 date: '2026-12-02'
-generated_at: 2026-12-02 04:02 UTC
+generated_at: 2026-12-02 06:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers
+    title: Bacteria linked to inflammatory bowel disease identified with help from
+      gamers
+    score: 208
+    comment_cnt: 72
+    comment_url: https://news.ycombinator.com/item?id=50720734
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/
+    title: Can we stop with the vulnerability fear, uncertainty and doubt, please
+    score: 179
+    comment_cnt: 125
+    comment_url: https://news.ycombinator.com/item?id=50723511
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.worksinprogress.news/p/the-invention-of-the-supermarket
+    title: The invention of the supermarket
+    score: 76
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50715208
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
     title: 'CellGemma: Predicting cell responses to help accelerate cancer research'
     score: 208
