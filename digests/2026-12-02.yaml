@@ -1,10 +1,40 @@
 date: '2026-12-02'
-generated_at: 2026-12-02 16:02 UTC
+generated_at: 2026-12-02 18:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://gamemaker.io/en/blog/gamemaker-ai-contributions
+    title: GameMaker adopts Godot's AI policy, hoping to establish consistency
+    score: 152
+    comment_cnt: 125
+    comment_url: https://news.ycombinator.com/item?id=50729675
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://anil.recoil.org/notes/ai-prepping
+    title: AI 'Prepping' for the Medium Term
+    score: 88
+    comment_cnt: 83
+    comment_url: https://news.ycombinator.com/item?id=50730923
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880
+    title: Nvidia Partners with SpaceX to Launch Datacenters into Space
+    score: 34
+    comment_cnt: 69
+    comment_url: https://news.ycombinator.com/item?id=50730556
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this
     title: Don't Trust People Who Talk Like This
     score: 456
