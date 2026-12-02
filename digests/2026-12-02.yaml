@@ -1,10 +1,40 @@
 date: '2026-12-02'
-generated_at: 2026-12-02 12:02 UTC
+generated_at: 2026-12-02 14:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.sltrib.com/annual-report-2026/
+    title: The cost of a story, and how it’s gone since we removed the paywall
+    score: 144
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50721097
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/
+    title: The Bitter Lesson Ate Your AI Factory
+    score: 111
+    comment_cnt: 99
+    comment_url: https://news.ycombinator.com/item?id=50727922
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://xetera.dev/article/tired-of-smokers
+    title: I'm tired of being around smokers – Xetera
+    score: 43
+    comment_cnt: 96
+    comment_url: https://news.ycombinator.com/item?id=50727349
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://xetera.dev/article/finding-your-isp-routers-credentials
     title: Finding your ISP router's credentials
     score: 158
