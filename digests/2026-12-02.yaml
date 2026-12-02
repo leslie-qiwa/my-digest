@@ -1,10 +1,30 @@
 date: '2026-12-02'
-generated_at: 2026-12-02 14:02 UTC
+generated_at: 2026-12-02 16:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this
+    title: Don't Trust People Who Talk Like This
+    score: 456
+    comment_cnt: 194
+    comment_url: https://news.ycombinator.com/item?id=50728302
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://eugenrochko.com/robots
+    title: Objections to "AI"
+    score: 267
+    comment_cnt: 337
+    comment_url: https://news.ycombinator.com/item?id=50729515
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.sltrib.com/annual-report-2026/
     title: The cost of a story, and how it’s gone since we removed the paywall
     score: 144
