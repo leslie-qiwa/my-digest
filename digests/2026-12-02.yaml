@@ -1,10 +1,31 @@
 date: '2026-12-02'
-generated_at: 2026-12-02 18:04 UTC
+generated_at: 2026-12-02 20:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://marcarea.com/weblog/2026/11/04/ai-and-me
+    title: The end of freelance web development
+    score: 141
+    comment_cnt: 111
+    comment_url: https://news.ycombinator.com/item?id=50732864
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings
+    title: Lawmakers describe 'willful blindness' by Nvidia's Huang about national
+      security
+    score: 109
+    comment_cnt: 76
+    comment_url: https://news.ycombinator.com/item?id=50731700
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://gamemaker.io/en/blog/gamemaker-ai-contributions
     title: GameMaker adopts Godot's AI policy, hoping to establish consistency
     score: 152
