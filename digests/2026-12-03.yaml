@@ -1,10 +1,30 @@
 date: '2026-12-03'
-generated_at: 2026-12-03 12:06 UTC
+generated_at: 2026-12-03 14:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
+    title: Agent harnesses need their eBPF
+    score: 215
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50740535
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://blog.cloudflare.com/project-quantum-leap/
+    title: Cloudflare will be fully post-quantum in 2027
+    score: 208
+    comment_cnt: 120
+    comment_url: https://news.ycombinator.com/item?id=50744609
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://ai-killchain.airwars.org
     title: Anatomy of an AI Kill Chain
     score: 221
