@@ -1,10 +1,20 @@
 date: '2026-12-03'
-generated_at: 2026-12-03 04:04 UTC
+generated_at: 2026-12-03 08:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://codeberg.org/ziglang/zig/pulls/37793
+    title: Zig gets improved float parser/formatter
+    score: 224
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50733624
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://engineering.moab.com/posts/subminute-ci/
     title: Subminute CI
     score: 140
