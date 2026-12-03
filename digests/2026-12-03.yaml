@@ -1,10 +1,50 @@
 date: '2026-12-03'
-generated_at: 2026-12-03 14:04 UTC
+generated_at: 2026-12-03 16:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/
+    title: Why is "Will Jesus Christ return" a Polymarket bet?
+    score: 106
+    comment_cnt: 119
+    comment_url: https://news.ycombinator.com/item?id=50745141
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://harmful.cat-v.org/software/
+    title: All Software Sucks
+    score: 94
+    comment_cnt: 83
+    comment_url: https://news.ycombinator.com/item?id=50745164
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/hyscaler/HyScribe
+    title: 'Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust'
+    score: 72
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50744619
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://data.yappman.com/shelf-price-index/
+    title: Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)
+    score: 71
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50743564
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
     title: Agent harnesses need their eBPF
     score: 215
