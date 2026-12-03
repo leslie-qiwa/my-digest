@@ -1,10 +1,50 @@
 date: '2026-12-03'
-generated_at: 2026-12-03 18:03 UTC
+generated_at: 2026-12-03 20:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://openeurollm.eu/blog/prelude-announcement
+    title: Prelude 9B open European model
+    score: 381
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=50749376
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.superlogical.com/updates/rex-available-to-everyone
+    title: Rex is now available to everyone
+    score: 296
+    comment_cnt: 119
+    comment_url: https://news.ycombinator.com/item?id=50749139
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/pihedy/laravel-cobol
+    title: Laravel for COBOL
+    score: 264
+    comment_cnt: 94
+    comment_url: https://news.ycombinator.com/item?id=50748433
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html
+    title: Goldman Sachs is seeing the first signs of AI taking American jobs
+    score: 77
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=50749819
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.grilled.media/feed-a-bee/
     title: Bayer's 'Feed a Bee' campaign was used to fight bee protections
     score: 363
