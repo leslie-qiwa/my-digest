@@ -1,0 +1,47 @@
+date: '2026-12-03'
+generated_at: 2026-12-03 00:04 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
+    title: Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+    score: 324
+    comment_cnt: 70
+    comment_url: https://news.ycombinator.com/item?id=50736464
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem
+    title: AI adoption is an org design problem
+    score: 107
+    comment_cnt: 79
+    comment_url: https://news.ycombinator.com/item?id=50733215
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/finiteloop/truss
+    title: 'Truss: A programming language optimized for agent-written software'
+    score: 92
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=50733838
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://twitter.com/Steve_Yegge/status/2127977854944288923
+    title: After a year of tinkering, my factory is finally running smoothly
+    score: 30
+    comment_cnt: 62
+    comment_url: https://news.ycombinator.com/item?id=50736864
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
