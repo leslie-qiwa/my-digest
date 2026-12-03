@@ -1,10 +1,51 @@
 date: '2026-12-03'
-generated_at: 2026-12-03 16:05 UTC
+generated_at: 2026-12-03 18:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.grilled.media/feed-a-bee/
+    title: Bayer's 'Feed a Bee' campaign was used to fight bee protections
+    score: 363
+    comment_cnt: 123
+    comment_url: https://news.ycombinator.com/item?id=50746447
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/welcome-to-the-sunny-side/misa77/tree/main
+    title: 'Show HN: misa77 – Up to 3x faster decompression than zstd, with better
+      ratios'
+    score: 200
+    comment_cnt: 63
+    comment_url: https://news.ycombinator.com/item?id=50742379
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://ruxytrace.com/research/thought-transfer/
+    title: Transferring Human Thoughts into Qwen
+    score: 132
+    comment_cnt: 59
+    comment_url: https://news.ycombinator.com/item?id=50745210
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+    title: How Far Behind Are Open-Weight Models?
+    score: 128
+    comment_cnt: 88
+    comment_url: https://news.ycombinator.com/item?id=50748168
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/
     title: Why is "Will Jesus Christ return" a Polymarket bet?
     score: 106
