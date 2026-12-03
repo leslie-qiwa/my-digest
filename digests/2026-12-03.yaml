@@ -1,10 +1,60 @@
 date: '2026-12-03'
-generated_at: 2026-12-03 08:04 UTC
+generated_at: 2026-12-03 12:06 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://ai-killchain.airwars.org
+    title: Anatomy of an AI Kill Chain
+    score: 221
+    comment_cnt: 136
+    comment_url: https://news.ycombinator.com/item?id=50742477
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/
+    title: Why the NSA Wants You to Hurry
+    score: 107
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50739205
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.discoveryloop.com/blog/our-seed-round/
+    title: Jeff Dean's startup raises $1.2B
+    score: 99
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=50740755
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://lsrx.net/blog/the-uberization-of-software
+    title: The Uberization of Software
+    score: 60
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50735630
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://joost.blog/share-of-new/
+    title: Only 22% of new sites run WordPress
+    score: 38
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50741302
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://codeberg.org/ziglang/zig/pulls/37793
     title: Zig gets improved float parser/formatter
     score: 224
