@@ -1,10 +1,40 @@
 date: '2026-12-04'
-generated_at: 2026-12-04 02:02 UTC
+generated_at: 2026-12-04 04:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://tailscale.com/blog/pqc-key-exchange
+    title: Post-quantum key exchange in Tailscale v1.106
+    score: 352
+    comment_cnt: 60
+    comment_url: https://news.ycombinator.com/item?id=50750276
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
+    title: Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090
+    score: 251
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50751970
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://drawsolve.com/blog/building-with-ai
+    title: I quit big tech to build with AI
+    score: 215
+    comment_cnt: 137
+    comment_url: https://news.ycombinator.com/item?id=50754860
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://claude.com/resources/articles/introducing-personal-finance-in-claude
     title: Personal Finance in Claude
     score: 57
