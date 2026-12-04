@@ -1,10 +1,51 @@
 date: '2026-12-04'
-generated_at: 2026-12-04 18:07 UTC
+generated_at: 2026-12-04 20:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://spectrum.ieee.org/anthropic-ipo-security
+    title: Claude still falls for old jailbreak exploits
+    score: 130
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50764475
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/weavon/weavon
+    title: 'Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without
+      TeX'
+    score: 124
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50762625
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.filfre.net/2026/12/icewind-dale/
+    title: Icewind Dale
+    score: 105
+    comment_cnt: 61
+    comment_url: https://news.ycombinator.com/item?id=50763626
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://cottageindustry.ai/p/victory-conditions
+    title: AI Victory Conditions
+    score: 31
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=50763235
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html
     title: How I almost found the eMudhra d=4 Private Key
     score: 296
