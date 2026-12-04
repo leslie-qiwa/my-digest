@@ -1,10 +1,60 @@
 date: '2026-12-04'
-generated_at: 2026-12-04 16:02 UTC
+generated_at: 2026-12-04 18:07 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html
+    title: How I almost found the eMudhra d=4 Private Key
+    score: 296
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50758376
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://an.dywa.ng/ecc.html
+    title: Did AI rediscover a cryptographic attack NSA had known since 2015?
+    score: 270
+    comment_cnt: 186
+    comment_url: https://news.ycombinator.com/item?id=50762585
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off
+    title: Fears over OpenAI missing revenue targets prompt tech sell-off
+    score: 155
+    comment_cnt: 103
+    comment_url: https://news.ycombinator.com/item?id=50760716
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://plaintextaccounting.org/
+    title: Plain Text Accounting
+    score: 146
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50756452
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://cleanyour.tv
+    title: 'CleanYourTV: Remove Ads and Bloat from Android TV and Google TV'
+    score: 116
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50762368
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://teodordermendzhiev.com/writing/why-arent-we-working-less/
     title: Why Aren't We Working Less?
     score: 212
@@ -216,3 +266,98 @@ feeds:
     summary_zh: ''
     content_file: ''
     summary: ''
+- id: golang-weekly
+  label: Golang Weekly
+  provider: rss_newsletter
+  items:
+  - url: https://golangweekly.com/link/193881/rss
+    title: 'Laravel Go: PHP''s Popular Framework Comes to Go'
+    summary: Laravel is a very popular full-stack PHP framework whose creator argues
+      framework conventions matter more than the language they run on. As such, he
+      built and released Laravel Rust, but there's now a Go version too, complete
+      with routing, models, queues and the like.
+    score: 0
+    tags: []
+    source: laravel.com
+    domain: laravel.com
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/193885/rss
+    title: A Go Proposal Tracker to See What's Coming Up
+    summary: Keeping up with Go's myriad proposals requires monitoring several sources
+      (I should know!) but Anton has built a tracker to summarize those that have
+      been implemented, accepted, or are likely to be. 29 have already landed for
+      Go 1.28, including sync.Counter and maps.Grow.
+    score: 0
+    tags: []
+    source: go.antonz.org
+    domain: go.antonz.org
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/193895/rss
+    title: Next.js Now Lets You Write Route Handlers in Go
+    summary: React framework Next.js has added experimental support for implementing
+      routes in Go (using ordinary net/http handler code), rather than JavaScript.
+      It's aimed at situations where "a backend workload benefits from a compiled
+      native language".
+    score: 0
+    tags: []
+    source: nextjs.org
+    domain: nextjs.org
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/193904/rss
+    title: 'VHS 2.0: The ''Home Video Recorder'' for CLIs'
+    summary: Handy for demos and docs, VHS lets you script a series of terminal actions
+      and record them to animated GIFs or videos. v2.0 drops ttyd and headless Chrome
+      for CVT, Charm's new terminal emulator for Go, so recordings are faster with
+      less to install.
+    score: 0
+    tags: []
+    source: github.com
+    domain: github.com
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/193907/rss
+    title: 'TinyGo 0.45: A Faster Compiler and More reflect Support'
+    summary: The Go compiler for 'small places' (e.g. for microcontrollers or to WebAssembly)
+      now supports more of reflect, so more existing packages Just Work™. The compiler
+      and its generated code are now faster as well.
+    score: 0
+    tags: []
+    source: tinygo.org
+    domain: tinygo.org
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/193908/rss
+    title: 'PG Proxy: Datadog''s Postgres Proxy and Connection Pooler'
+    summary: Datadog has open sourced its Go-powered drop-in PgBouncer replacement
+      it uses to handle trillions of queries a month across its Postgres fleet. It
+      can also be embedded as a Go library with hooks for your own auth/telemetry.
+    score: 0
+    tags: []
+    source: www.datadoghq.com
+    domain: www.datadoghq.com
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/193909/rss
+    title: 'sh 3.15: The Shell Parser, Formatter, and Interpreter'
+    summary: Best known for shfmt, sh also includes an interpreter you can embed in
+      Go apps. v3.15 brings the interpreter closer to Bash's behavior and hardens
+      it against untrusted scripts.
+    score: 0
+    tags: []
+    source: github.com
+    domain: github.com
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/193911/rss
+    title: 'Marmot: An Experimental Go Compiler Built on MLIR and LLVM'
+    summary: A very experimental Go compiler that can already compile existing Go
+      code and modules into smaller and often faster binaries.
+    score: 0
+    tags: []
+    source: marmot.gaurav.zip
+    domain: marmot.gaurav.zip
+    summary_zh: ''
+    content_file: ''
