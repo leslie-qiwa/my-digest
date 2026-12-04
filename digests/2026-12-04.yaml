@@ -1,0 +1,37 @@
+date: '2026-12-04'
+generated_at: 2026-12-04 00:02 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://nixos.org/blog/announcements/2026/nixos-2611/
+    title: NixOS 26.11
+    score: 316
+    comment_cnt: 137
+    comment_url: https://news.ycombinator.com/item?id=50751083
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/
+    title: Redmond WA Police secretly implemented AI mass surveillance
+    score: 205
+    comment_cnt: 161
+    comment_url: https://news.ycombinator.com/item?id=50752383
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/
+    title: 'macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous'
+    score: 139
+    comment_cnt: 78
+    comment_url: https://news.ycombinator.com/item?id=50752861
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
