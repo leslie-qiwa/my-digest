@@ -1,10 +1,30 @@
 date: '2026-12-04'
-generated_at: 2026-12-04 14:02 UTC
+generated_at: 2026-12-04 16:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://teodordermendzhiev.com/writing/why-arent-we-working-less/
+    title: Why Aren't We Working Less?
+    score: 212
+    comment_cnt: 299
+    comment_url: https://news.ycombinator.com/item?id=50760374
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer
+    title: How I Stopped Dreading 9000-Line PRs and Remain the Engineer
+    score: 56
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50752914
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.timdbg.com/posts/dbgos-actor-model/
     title: 'An OS with no threads: The Actor Model'
     score: 127
