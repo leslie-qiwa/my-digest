@@ -1,10 +1,40 @@
 date: '2026-12-04'
-generated_at: 2026-12-04 12:03 UTC
+generated_at: 2026-12-04 14:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.timdbg.com/posts/dbgos-actor-model/
+    title: 'An OS with no threads: The Actor Model'
+    score: 127
+    comment_cnt: 60
+    comment_url: https://news.ycombinator.com/item?id=50758542
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler
+    title: Am I a developer or just a good Googler? (2013)
+    score: 122
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50755297
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50760079
+    title: 'Ask HN: What non-AI products are you working on?'
+    score: 46
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=50760079
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://bfl.ai/blog/flux-3-1
     title: Flux 3.1 Image
     score: 162
