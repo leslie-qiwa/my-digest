@@ -1,10 +1,30 @@
 date: '2026-12-05'
-generated_at: 2026-12-05 14:03 UTC
+generated_at: 2026-12-05 16:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://github.com/needlestack/lest-c64
+    title: C64 3D first person game written in assembly by an LLM
+    score: 124
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50765708
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/eslint/eslint/discussions/21626
+    title: Why not rewrite ESLint in Rust?
+    score: 94
+    comment_cnt: 94
+    comment_url: https://news.ycombinator.com/item?id=50773224
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://bspicesim.com/
     title: BetterSPICE is a free, open-source SPICE circuit simulator
     score: 164
