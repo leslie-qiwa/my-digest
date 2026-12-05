@@ -1,10 +1,20 @@
 date: '2026-12-05'
-generated_at: 2026-12-05 08:02 UTC
+generated_at: 2026-12-05 10:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve
+    title: I pen plotted secp256k1 (Bitcoin's elliptic curve)
+    score: 205
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50763308
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://andonlabs.com/evals/mmm-bench
     title: 'Make Me a Million-Bench: a benchmark where AIs build companies in the
       real world'
