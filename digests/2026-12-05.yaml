@@ -1,10 +1,21 @@
 date: '2026-12-05'
-generated_at: 2026-12-05 06:02 UTC
+generated_at: 2026-12-05 08:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://andonlabs.com/evals/mmm-bench
+    title: 'Make Me a Million-Bench: a benchmark where AIs build companies in the
+      real world'
+    score: 70
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50769052
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
     title: 'OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]'
     score: 144
