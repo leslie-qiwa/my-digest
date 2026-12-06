@@ -1,10 +1,20 @@
 date: '2026-12-06'
-generated_at: 2026-12-06 02:02 UTC
+generated_at: 2026-12-06 04:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+    title: The bitter lesson for agent memory
+    score: 163
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50779419
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.vulncheck.com/blog/openemr-under-siege
     title: OpenEMR Electronic Health Record Platform Under Siege
     score: 132
