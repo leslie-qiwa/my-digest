@@ -1,10 +1,60 @@
 date: '2026-12-06'
-generated_at: 2026-12-06 20:02 UTC
+generated_at: 2026-12-06 22:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.dogatekin.com/blog/zurich-cryptogram/
+    title: Cracking the cryptogram in a Zürich law firm's window
+    score: 333
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50785014
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/ActionRetro/nugget-linux
+    title: Linux 7.3 on a stock 4 MB Macintosh Plus
+    score: 182
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50779630
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi
+    title: Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI
+    score: 174
+    comment_cnt: 83
+    comment_url: https://news.ycombinator.com/item?id=50787332
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://ecdlp.live/
+    title: How fast can you break an elliptic curve?
+    score: 172
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50785772
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/
+    title: Using Kindle Paperwhite first gen (5th gen) in 2026
+    score: 70
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50785178
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.everstrike.io/mt-gox-repayment-timeline/
     title: Mt. Gox still hasn't finished paying creditors, 12 years on
     score: 153
