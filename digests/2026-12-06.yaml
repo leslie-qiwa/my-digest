@@ -1,10 +1,20 @@
 date: '2026-12-06'
-generated_at: 2026-12-06 12:03 UTC
+generated_at: 2026-12-06 14:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94
+    title: OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
+    score: 272
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=50781297
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m
     title: Intel confirms Hyper-Threading flaw in several CPUs
     score: 118
