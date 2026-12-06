@@ -1,10 +1,30 @@
 date: '2026-12-06'
-generated_at: 2026-12-06 08:02 UTC
+generated_at: 2026-12-06 10:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://microsoft.ai/news/mai-transcribe-2-5/
+    title: 'MAI Transcribe 2.5: The new frontier of speech recognition'
+    score: 217
+    comment_cnt: 60
+    comment_url: https://news.ycombinator.com/item?id=50780836
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
+    title: Gaia unveils two-billion-star map of our galaxy and beyond
+    score: 165
+    comment_cnt: 63
+    comment_url: https://news.ycombinator.com/item?id=50780204
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.openbridge.no
     title: OpenBridge, a modern standard for industrial UIs
     score: 278
