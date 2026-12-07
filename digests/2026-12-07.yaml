@@ -1,10 +1,81 @@
 date: '2026-12-07'
-generated_at: 2026-12-07 18:03 UTC
+generated_at: 2026-12-07 20:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://fig.blue/posts/they-are-vibecoding-in-the-field/
+    title: They are vibecoding in the field
+    score: 161
+    comment_cnt: 108
+    comment_url: https://news.ycombinator.com/item?id=50797510
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives
+    title: GitHub needs collective moderation primitives
+    score: 125
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50797440
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://takeitapart.app/
+    title: 'Bento: Take Software Apart'
+    score: 120
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50796407
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://arxiv.org/abs/2612.07426
+    title: 'Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential
+      Proxies'
+    score: 120
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50797112
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap
+    title: Small acts of kindness matter more than you think (2023)
+    score: 112
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50797321
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/
+    title: 'NYC Schools Shut Off AI Features in Google Search: ''We Are Taking a Stand'''
+    score: 83
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=50798847
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50797973
+    title: 'Ask HN: Is Learning a Waste of Time?'
+    score: 50
+    comment_cnt: 72
+    comment_url: https://news.ycombinator.com/item?id=50797973
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
     title: 'What AI math is like: a look into the sub-n-log-n multiplication algorithm'
     score: 201
