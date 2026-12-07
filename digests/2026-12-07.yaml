@@ -1,10 +1,21 @@
 date: '2026-12-07'
-generated_at: 2026-12-07 10:02 UTC
+generated_at: 2026-12-07 12:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://ashutoshai.com/showcase/guides/local-family-medical-companion
+    title: Build a 100% Local Family Medical Companion on Mac with Google MedGemma
+      2
+    score: 179
+    comment_cnt: 62
+    comment_url: https://news.ycombinator.com/item?id=50787943
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/matu6968/open-mt7601u-fw
     title: Open source firmware for MediaTek MT7601U USB WiFi cards
     score: 188
