@@ -1,10 +1,30 @@
 date: '2026-12-07'
-generated_at: 2026-12-07 14:02 UTC
+generated_at: 2026-12-07 16:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/
+    title: 'No Internet, No Problem: LoRa for an Off-Grid Alpine Hut'
+    score: 291
+    comment_cnt: 94
+    comment_url: https://news.ycombinator.com/item?id=50793627
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140
+    title: French chateau owner takes Google to court over fake reviews
+    score: 94
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50788870
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
     title: RCE Exploit in TeamViewer
     score: 213
