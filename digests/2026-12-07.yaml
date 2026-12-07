@@ -1,10 +1,40 @@
 date: '2026-12-07'
-generated_at: 2026-12-07 16:02 UTC
+generated_at: 2026-12-07 18:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
+    title: 'What AI math is like: a look into the sub-n-log-n multiplication algorithm'
+    score: 201
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=50792109
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era
+    title: The Flattening of Culture Enters the A.I. Era
+    score: 112
+    comment_cnt: 76
+    comment_url: https://news.ycombinator.com/item?id=50795092
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.obdev.at/products/littlesnitch/index.html
+    title: Little Snitch 7 is available
+    score: 88
+    comment_cnt: 59
+    comment_url: https://news.ycombinator.com/item?id=50797207
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/
     title: 'No Internet, No Problem: LoRa for an Off-Grid Alpine Hut'
     score: 291
