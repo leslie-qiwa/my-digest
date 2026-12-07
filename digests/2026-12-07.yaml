@@ -1,10 +1,30 @@
 date: '2026-12-07'
-generated_at: 2026-12-07 12:02 UTC
+generated_at: 2026-12-07 14:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
+    title: RCE Exploit in TeamViewer
+    score: 213
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50793983
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://matduggan.com/so-all-software-is-free-as-in-money-now/
+    title: So all software is free as in money now?
+    score: 143
+    comment_cnt: 127
+    comment_url: https://news.ycombinator.com/item?id=50792816
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://ashutoshai.com/showcase/guides/local-family-medical-companion
     title: Build a 100% Local Family Medical Companion on Mac with Google MedGemma
       2
