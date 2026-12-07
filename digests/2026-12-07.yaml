@@ -1,10 +1,40 @@
 date: '2026-12-07'
-generated_at: 2026-12-07 20:04 UTC
+generated_at: 2026-12-07 22:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.int08h.com/post/p-256-obituary/
+    title: P-256, Workhorse Elliptic Curve, Dies at 29
+    score: 259
+    comment_cnt: 99
+    comment_url: https://news.ycombinator.com/item?id=50794739
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
+    title: Lawmakers Probe Data Security at ID Verification Firms
+    score: 146
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50796259
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://namios.dev/namios
+    title: 'NamiOS: Declarative, Opinionated and Polished Linux'
+    score: 62
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50796264
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://fig.blue/posts/they-are-vibecoding-in-the-field/
     title: They are vibecoding in the field
     score: 161
