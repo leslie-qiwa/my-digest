@@ -1,10 +1,20 @@
 date: '2026-12-08'
-generated_at: 2026-12-08 14:04 UTC
+generated_at: 2026-12-08 16:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=50808369
+    title: 'Ask HN: How do I make less mistakes?'
+    score: 50
+    comment_cnt: 70
+    comment_url: https://news.ycombinator.com/item?id=50808369
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
     title: HashiCorp Has Been Breached
     score: 221
