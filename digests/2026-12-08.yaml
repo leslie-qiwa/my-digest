@@ -1,10 +1,41 @@
 date: '2026-12-08'
-generated_at: 2026-12-08 12:03 UTC
+generated_at: 2026-12-08 14:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+    title: HashiCorp Has Been Breached
+    score: 221
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50807594
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
+    title: Local LLM Development is here?
+    score: 78
+    comment_cnt: 98
+    comment_url: https://news.ycombinator.com/item?id=50806994
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en
+    title: '''War Thunder'' Forum, Famous for Leaking Government Secrets, Is Shutting
+      Down'
+    score: 76
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50807349
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://news.ycombinator.com/item?id=50805617
     title: Ten years ago I asked HN for help
     score: 470
