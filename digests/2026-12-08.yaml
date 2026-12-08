@@ -1,10 +1,20 @@
 date: '2026-12-08'
-generated_at: 2026-12-08 06:03 UTC
+generated_at: 2026-12-08 12:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=50805617
+    title: Ten years ago I asked HN for help
+    score: 470
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=50805617
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
     title: 'Allstate CEO: widespread tech outage was ''necessary'' and done ''intentionally'''
     score: 162
