@@ -1,10 +1,20 @@
 date: '2026-12-08'
-generated_at: 2026-12-08 04:03 UTC
+generated_at: 2026-12-08 06:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
+    title: 'Allstate CEO: widespread tech outage was ''necessary'' and done ''intentionally'''
+    score: 162
+    comment_cnt: 82
+    comment_url: https://news.ycombinator.com/item?id=50803268
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
     title: 21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6
       packets
