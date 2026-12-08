@@ -1,10 +1,80 @@
 date: '2026-12-08'
-generated_at: 2026-12-08 16:02 UTC
+generated_at: 2026-12-08 18:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://mrbruh.com/zoom/
+    title: Finding a zero-day RCE in Zoom's custom video codec
+    score: 305
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50803168
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+    title: Donald Knuth, Near the End
+    score: 296
+    comment_cnt: 212
+    comment_url: https://news.ycombinator.com/item?id=50809071
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/
+    title: Record number of downloads and donations for LibreOffice
+    score: 238
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=50810194
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+    title: Nano Banana 3
+    score: 199
+    comment_cnt: 90
+    comment_url: https://news.ycombinator.com/item?id=50810966
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50808749
+    title: 'Ask HN: I''m Burned Out'
+    score: 169
+    comment_cnt: 96
+    comment_url: https://news.ycombinator.com/item?id=50808749
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/
+    title: Updates to R2 Pricing in 2027
+    score: 122
+    comment_cnt: 61
+    comment_url: https://news.ycombinator.com/item?id=50809372
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.math.columbia.edu/~woit/wordpress/?p=16037
+    title: The Singularity
+    score: 50
+    comment_cnt: 73
+    comment_url: https://news.ycombinator.com/item?id=50810265
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://news.ycombinator.com/item?id=50808369
     title: 'Ask HN: How do I make less mistakes?'
     score: 50
