@@ -1,10 +1,40 @@
 date: '2026-12-08'
-generated_at: 2026-12-08 18:05 UTC
+generated_at: 2026-12-08 20:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380
+    title: Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations
+    score: 484
+    comment_cnt: 221
+    comment_url: https://news.ycombinator.com/item?id=50812001
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance
+    title: The EU is sneaking Chat Control mass surveillance through the backdoor
+    score: 295
+    comment_cnt: 136
+    comment_url: https://news.ycombinator.com/item?id=50810882
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html
+    title: Australia Post hacked, data of 5M customers accessed
+    score: 132
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=50809429
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://mrbruh.com/zoom/
     title: Finding a zero-day RCE in Zoom's custom video codec
     score: 305
