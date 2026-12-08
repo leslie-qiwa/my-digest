@@ -1,10 +1,60 @@
 date: '2026-12-08'
-generated_at: 2026-12-08 20:03 UTC
+generated_at: 2026-12-08 22:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://openrouter.ai/state-of-ai/2026
+    title: State of AI, 2026
+    score: 207
+    comment_cnt: 79
+    comment_url: https://news.ycombinator.com/item?id=50810899
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/
+    title: Frank Miller has died
+    score: 171
+    comment_cnt: 71
+    comment_url: https://news.ycombinator.com/item?id=50811152
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+    title: Copilot Fusion
+    score: 117
+    comment_cnt: 76
+    comment_url: https://news.ycombinator.com/item?id=50811663
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion
+    title: Why I worry about superhuman AI persuasion
+    score: 38
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=50813038
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling
+    title: What are OnlyFans creators really selling?
+    score: 28
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50814242
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380
     title: Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations
     score: 484
