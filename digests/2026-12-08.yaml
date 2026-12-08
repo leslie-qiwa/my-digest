@@ -1,10 +1,31 @@
 date: '2026-12-08'
-generated_at: 2026-12-08 02:03 UTC
+generated_at: 2026-12-08 04:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+    title: 21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6
+      packets
+    score: 191
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50800830
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://twitter.com/__alpoge__/status/2130080183470411888
+    title: Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures
+    score: 133
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50802204
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://ai-circular-economy.com/
     title: 'AI circular financing, mapped: is there an AI bubble?'
     score: 48
