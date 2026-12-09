@@ -1,0 +1,48 @@
+date: '2026-12-09'
+generated_at: 2026-12-09 02:02 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://www.nianticspatial.com/blog/vega
+    title: Vega
+    score: 284
+    comment_cnt: 75
+    comment_url: https://news.ycombinator.com/item?id=50813095
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://web.eecs.umich.edu/~paulgrub/essay.html
+    title: 'Un cri de Cœur chiffré: restricting LLM usage for cryptography research
+      is bad'
+    score: 204
+    comment_cnt: 67
+    comment_url: https://news.ycombinator.com/item?id=50813672
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can
+    title: Life has seven secrets but I can only remember one at a time
+    score: 199
+    comment_cnt: 73
+    comment_url: https://news.ycombinator.com/item?id=50810573
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://yalereview.org/article/charlie-tyson-new-autodidacts
+    title: The New Autodidacts
+    score: 112
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50804628
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
