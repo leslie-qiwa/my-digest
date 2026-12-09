@@ -1,10 +1,40 @@
 date: '2026-12-09'
-generated_at: 2026-12-09 16:03 UTC
+generated_at: 2026-12-09 18:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://weightspacelabs.ai/theta/
+    title: Theta. The first foundation model of neural networks
+    score: 257
+    comment_cnt: 104
+    comment_url: https://news.ycombinator.com/item?id=50823377
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://betterstack.com/blog/hetzner-locks-our-servers/
+    title: Hetzner threatened to lock out BetterStack
+    score: 153
+    comment_cnt: 113
+    comment_url: https://news.ycombinator.com/item?id=50823972
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://asteriskmag.com/issues/16/we-are-all-playable-characters
+    title: We Are All Playable Characters
+    score: 61
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50820041
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://news.ycombinator.com/item?id=50822944
     title: Why are we taking AI executives seriously?
     score: 174
