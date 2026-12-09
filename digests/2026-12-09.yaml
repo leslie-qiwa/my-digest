@@ -1,10 +1,30 @@
 date: '2026-12-09'
-generated_at: 2026-12-09 10:02 UTC
+generated_at: 2026-12-09 14:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/
+    title: Kodak Revives Microfilm for Long-Term Records Preservation
+    score: 252
+    comment_cnt: 116
+    comment_url: https://news.ycombinator.com/item?id=50818663
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/
+    title: Apple launches iPhone which can be restricted remotely for missed payments
+    score: 51
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50818115
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/
     title: Cloudflare CLI (cf) 1.0 is now generally available
     score: 187
