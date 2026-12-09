@@ -1,10 +1,30 @@
 date: '2026-12-09'
-generated_at: 2026-12-09 14:03 UTC
+generated_at: 2026-12-09 16:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=50822944
+    title: Why are we taking AI executives seriously?
+    score: 174
+    comment_cnt: 82
+    comment_url: https://news.ycombinator.com/item?id=50822944
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://arxiv.org/abs/2612.13694
+    title: Quantum attacks on ECC within the block times of most cryptocurrencies
+    score: 52
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50821821
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/
     title: Kodak Revives Microfilm for Long-Term Records Preservation
     score: 252
