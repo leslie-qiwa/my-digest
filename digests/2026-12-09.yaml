@@ -1,10 +1,20 @@
 date: '2026-12-09'
-generated_at: 2026-12-09 02:02 UTC
+generated_at: 2026-12-09 04:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/
+    title: AI made me quit my developer career
+    score: 67
+    comment_cnt: 83
+    comment_url: https://news.ycombinator.com/item?id=50816789
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.nianticspatial.com/blog/vega
     title: Vega
     score: 284
