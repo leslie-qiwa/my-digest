@@ -1,10 +1,20 @@
 date: '2026-12-09'
-generated_at: 2026-12-09 06:03 UTC
+generated_at: 2026-12-09 08:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.anthropic.com/legal/aup
+    title: Our policy now prohibits using Claude to research ways to break cryptography
+    score: 43
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50819079
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/google/anneal
     title: Anneal – Formal verification for Rust programs in Lean 4
     score: 151
