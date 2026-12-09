@@ -1,10 +1,40 @@
 date: '2026-12-09'
-generated_at: 2026-12-09 18:03 UTC
+generated_at: 2026-12-09 20:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/
+    title: Solitaire shows ads on Windows 11, charges $19.99 a year to remove them
+    score: 368
+    comment_cnt: 254
+    comment_url: https://news.ycombinator.com/item?id=50825765
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.bbc.com/news/articles/cmg46px4gee7o
+    title: Anthropic tries to block Claude from being used to crack security systems
+    score: 148
+    comment_cnt: 139
+    comment_url: https://news.ycombinator.com/item?id=50825328
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion
+    title: Looks Like the Intelligence Explosion Will Happen in 2027 After All
+    score: 53
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50822139
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://weightspacelabs.ai/theta/
     title: Theta. The first foundation model of neural networks
     score: 257
