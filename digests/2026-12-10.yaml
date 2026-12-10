@@ -1,0 +1,37 @@
+date: '2026-12-10'
+generated_at: 2026-12-10 02:02 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/
+    title: After Oakland installed classroom air purifiers, kids missed less school
+    score: 362
+    comment_cnt: 186
+    comment_url: https://news.ycombinator.com/item?id=50828982
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://olo-desktop.com/
+    title: Olo – A whole desktop for Linux, in the spirit of BeOS
+    score: 217
+    comment_cnt: 129
+    comment_url: https://news.ycombinator.com/item?id=50829167
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+    title: Google AI Ultra plan in eligible coding agents
+    score: 70
+    comment_cnt: 77
+    comment_url: https://news.ycombinator.com/item?id=50830140
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
