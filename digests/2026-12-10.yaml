@@ -1,10 +1,20 @@
 date: '2026-12-10'
-generated_at: 2026-12-10 14:03 UTC
+generated_at: 2026-12-10 16:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://whyileftgoogle.ai/
+    title: Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement
+    score: 60
+    comment_cnt: 86
+    comment_url: https://news.ycombinator.com/item?id=50839045
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://hyperknot.com/blog/github-sponsors-fee-bug/
     title: GitHub Sponsors took a $1k fee on a $1k donation
     score: 817
