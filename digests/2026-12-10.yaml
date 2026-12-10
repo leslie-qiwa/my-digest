@@ -1,10 +1,61 @@
 date: '2026-12-10'
-generated_at: 2026-12-10 12:04 UTC
+generated_at: 2026-12-10 14:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://hyperknot.com/blog/github-sponsors-fee-bug/
+    title: GitHub Sponsors took a $1k fee on a $1k donation
+    score: 817
+    comment_cnt: 125
+    comment_url: https://news.ycombinator.com/item?id=50837118
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://maccus.fr/en/theta-danish-social-network/
+    title: Danish nonprofit Facebook alternative passed its two-year user goal in
+      two days
+    score: 327
+    comment_cnt: 157
+    comment_url: https://news.ycombinator.com/item?id=50836606
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/
+    title: Apple tests locking iPhone apps over missed device payments
+    score: 114
+    comment_cnt: 70
+    comment_url: https://news.ycombinator.com/item?id=50835942
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://flit.bike/stolen-ebike-recovery-the-flit-way/
+    title: Stolen ebike recovery, the FLIT way
+    score: 95
+    comment_cnt: 60
+    comment_url: https://news.ycombinator.com/item?id=50835779
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://hatamoto.dev/post/funding-hatamoto-300k-no-vc
+    title: I'm funding my open source CMS with $300K
+    score: 32
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50835828
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
     title: Cloudflare's forced withdrawal of 1.1.1.1 from Belgium
     score: 288
