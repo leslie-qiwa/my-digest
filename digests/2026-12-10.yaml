@@ -1,10 +1,20 @@
 date: '2026-12-10'
-generated_at: 2026-12-10 08:02 UTC
+generated_at: 2026-12-10 10:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/
+    title: Nvidia Just Issued a Slew of New Warnings About Problems with Its Business
+    score: 128
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50831621
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/tiann/iDroid
     title: Run iOS 27 as an App on Android
     score: 165
