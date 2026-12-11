@@ -1,10 +1,50 @@
 date: '2026-12-11'
-generated_at: 2026-12-11 16:03 UTC
+generated_at: 2026-12-11 18:06 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
+    title: Stop the STOP CSAM Act
+    score: 520
+    comment_cnt: 159
+    comment_url: https://news.ycombinator.com/item?id=50854703
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://earendil.com/posts/radius/
+    title: Radius
+    score: 178
+    comment_cnt: 125
+    comment_url: https://news.ycombinator.com/item?id=50853931
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/
+    title: If Europe does not support the ICC, then what good is Europe?
+    score: 62
+    comment_cnt: 63
+    comment_url: https://news.ycombinator.com/item?id=50850184
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50854831
+    title: 'Ask HN: Technical Books for Learning AI?'
+    score: 46
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50854831
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/
     title: Whoops We All Relied on Microsoft and Got Burned Again
     score: 298
@@ -189,3 +229,75 @@ feeds:
     summary_zh: ''
     content_file: ''
     summary: ''
+- id: golang-weekly
+  label: Golang Weekly
+  provider: rss_newsletter
+  items:
+  - url: https://golangweekly.com/link/194235/rss
+    title: How Optimizing a Go Service Led to an Outage
+    summary: A substantial postmortem that traces an outage at Honeycomb to an RWMutex
+      that got slower at handing off to writers as load went up, which earlier bottlenecks
+      had hidden! Liz Fong-Jones has since filed Go issues on a lock throughput cliff
+      and a GOMEMLIMIT sweep bottleneck, with fixes for both merged
+    score: 0
+    tags: []
+    source: www.honeycomb.io
+    domain: www.honeycomb.io
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194244/rss
+    title: What Goes On Behind a GUI
+    summary: The creator of the Fyne toolkit walks through the various technical layers
+      involved in handling interactions and updating the display in GUI environments,
+      from framebuffers and the GPU to compositors and input events.
+    score: 0
+    tags: []
+    source: internals-for-interns.com
+    domain: internals-for-interns.com
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194252/rss
+    title: 'Crush 1.0: Charm''s Terminal-Based Coding Agent'
+    summary: 🤖 — Under development since mid 2025, Charm's Go-powered Claude Code/OpenCode-like
+      agentic development tool reaches a 'symbolic' 1.0 release. It also gets an official
+      Web site (with docs), and v1.0 adds the ability for Crush to run interactive
+      terminals you can use simultaneously alongside an agent.
+    score: 0
+    tags: []
+    source: github.com
+    domain: github.com
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194256/rss
+    title: 'gofeed 2.0: A Parser for RSS, Atom, and JSON Feeds'
+    summary: A flexible parser for handling RSS, Atom, and JSON feeds in a format
+      agnostic way. v2.0 is a clean rewrite with more tolerance for the mangled encodings
+      and invalid XML often found in real feeds in the wild.
+    score: 0
+    tags: []
+    source: github.com
+    domain: github.com
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194260/rss
+    title: 'Chroma 3.x: Pure Go General Purpose Syntax Highlighting'
+    summary: Inspired by Python's Pygments, Chroma turns code into highlighted HTML,
+      SVG, or terminal output. There's an online playground to check it out. v3 tidies
+      up its API and is a bit more efficient. There's a migration guide for existing
+      v2 users.
+    score: 0
+    tags: []
+    source: github.com
+    domain: github.com
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194263/rss
+    title: 'vz 4.0: Create Virtual Machines on macOS from Go'
+    summary: Used by Lima, vz provides Go bindings to the macOS Virtualization framework.
+      Notably, v4 lets you embed a guest display in your own Fyne, Wails, or Gio window.
+    score: 0
+    tags: []
+    source: blog.codehex.dev
+    domain: blog.codehex.dev
+    summary_zh: ''
+    content_file: ''
