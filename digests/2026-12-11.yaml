@@ -1,10 +1,30 @@
 date: '2026-12-11'
-generated_at: 2026-12-11 14:03 UTC
+generated_at: 2026-12-11 16:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/
+    title: Whoops We All Relied on Microsoft and Got Burned Again
+    score: 298
+    comment_cnt: 122
+    comment_url: https://news.ycombinator.com/item?id=50851912
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://seg6.space/underlay/
+    title: 'Show HN: Underlay, Arch Linux full screen on a Mac without dual booting'
+    score: 90
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50848651
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
     title: Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE
       Act
