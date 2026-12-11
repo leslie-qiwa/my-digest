@@ -1,10 +1,40 @@
 date: '2026-12-11'
-generated_at: 2026-12-11 06:03 UTC
+generated_at: 2026-12-11 10:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/
+    title: New Danish social network Theta reaches 86k users in two days
+    score: 932
+    comment_cnt: 402
+    comment_url: https://news.ycombinator.com/item?id=50836606
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
+    title: Is your son an open source AI hacker?
+    score: 425
+    comment_cnt: 88
+    comment_url: https://news.ycombinator.com/item?id=50848787
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
+    title: How to Make Real Pixel Art Games with AI
+    score: 122
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50849320
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://twitter.com/franzbruckhoff/status/2130839147124519241
     title: US govt and frontier AI labs plotting to quickly kill off open-weight AI
       models
