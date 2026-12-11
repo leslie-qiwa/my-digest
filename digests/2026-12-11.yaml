@@ -1,10 +1,40 @@
 date: '2026-12-11'
-generated_at: 2026-12-11 20:03 UTC
+generated_at: 2026-12-11 22:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/
+    title: UK police are using phone-extraction technology against activists
+    score: 358
+    comment_cnt: 238
+    comment_url: https://news.ycombinator.com/item?id=50856029
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.swissre.com/reinsurance/insights/waymo-safety.html
+    title: What insurance claims say about Waymo safety
+    score: 147
+    comment_cnt: 127
+    comment_url: https://news.ycombinator.com/item?id=50857341
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/charmbracelet/crush/releases/tag/v1.0.0
+    title: Crush v1.0.0
+    score: 128
+    comment_cnt: 83
+    comment_url: https://news.ycombinator.com/item?id=50856699
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://openai.com/index/introducing-gpt-6-3-astra/
     title: GPT-6.3 Astra
     score: 402
