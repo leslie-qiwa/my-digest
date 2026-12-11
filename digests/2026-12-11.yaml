@@ -1,0 +1,37 @@
+date: '2026-12-11'
+generated_at: 2026-12-11 02:02 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://www.bbc.com/news/articles/cvj6lg1nk2p2o
+    title: Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel
+    score: 310
+    comment_cnt: 212
+    comment_url: https://news.ycombinator.com/item?id=50844068
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://wassimulator.com/blog/programming-vehicles-in-games
+    title: Programming Vehicles in Games
+    score: 174
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50837498
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot
+    title: Visualizing code helps a lot
+    score: 145
+    comment_cnt: 59
+    comment_url: https://news.ycombinator.com/item?id=50843876
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
