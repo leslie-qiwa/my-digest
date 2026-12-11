@@ -1,10 +1,53 @@
 date: '2026-12-11'
-generated_at: 2026-12-11 12:03 UTC
+generated_at: 2026-12-11 14:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
+    title: Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE
+      Act
+    score: 381
+    comment_cnt: 175
+    comment_url: https://news.ycombinator.com/item?id=50852005
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://eaton-works.com/2026/12/10/god-mode-at-the-border/
+    title: Compromising Global Passport, Visa and Immigration Systems
+    score: 184
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=50850084
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
+    title: Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at
+      81
+    score: 146
+    comment_cnt: 70
+    comment_url: https://news.ycombinator.com/item?id=50850750
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.anthropic.com/news/risk-report-updates
+    title: Updating the alignment and AI R&D risk assessments from our August Risk
+      Report
+    score: 92
+    comment_cnt: 63
+    comment_url: https://news.ycombinator.com/item?id=50850547
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
     title: Unpatched Critical Vulnerabilities in Orjson
     score: 219
