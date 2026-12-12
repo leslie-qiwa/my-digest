@@ -1,10 +1,30 @@
 date: '2026-12-12'
-generated_at: 2026-12-12 10:03 UTC
+generated_at: 2026-12-12 14:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.danshapiro.com/blog/2026/12/search-smuggling/
+    title: 'Search smuggling: AI rigs its research to prove its point'
+    score: 312
+    comment_cnt: 90
+    comment_url: https://news.ycombinator.com/item?id=50863065
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://neilmacintyre.com/posts/trace-act/
+    title: Notes on the TRACE Act
+    score: 187
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=50862859
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://asteriskmag.com/issues/15/how-diplomats-see-the-world
     title: How Diplomats See the World
     score: 233
