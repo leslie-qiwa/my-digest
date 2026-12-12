@@ -1,10 +1,20 @@
 date: '2026-12-12'
-generated_at: 2026-12-12 04:03 UTC
+generated_at: 2026-12-12 06:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to
+    title: I asked my agent for a Kubernetes cluster. It built me Buubernetes
+    score: 57
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50855832
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://posthog.com/blog/posthog-attack-dec-2026
     title: PostHog got attacked and what we're doing about it
     score: 106
