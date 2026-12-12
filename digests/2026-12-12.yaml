@@ -1,10 +1,40 @@
 date: '2026-12-12'
-generated_at: 2026-12-12 06:03 UTC
+generated_at: 2026-12-12 08:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://moreisdifferent.blog/p/detecting-random-number-generator
+    title: Detecting unreported random number generation in scientific papers
+    score: 278
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50859662
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/jart/cosmopolitan/releases/tag/5.0.0
+    title: Cosmopolitan v5.0
+    score: 254
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50860580
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/
+    title: 'Secret Squares: Why Do Quadratic Forms Rule Physics?'
+    score: 101
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50856305
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to
     title: I asked my agent for a Kubernetes cluster. It built me Buubernetes
     score: 57
