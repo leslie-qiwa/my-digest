@@ -1,10 +1,30 @@
 date: '2026-12-13'
-generated_at: 2026-12-13 18:02 UTC
+generated_at: 2026-12-13 20:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.sid.ai/research/llm-output-vs-human-text
+    title: AI is writing the equivalent of the public internet every 15 days
+    score: 68
+    comment_cnt: 70
+    comment_url: https://news.ycombinator.com/item?id=50879862
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50876719
+    title: 'Ask HN: Has anyone written a complex software system with Claude?'
+    score: 36
+    comment_cnt: 60
+    comment_url: https://news.ycombinator.com/item?id=50876719
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/
     title: I turned my hometown into a 144 km² open world by talking to an old Echo
       Dot
