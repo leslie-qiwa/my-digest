@@ -1,10 +1,30 @@
 date: '2026-12-13'
-generated_at: 2026-12-13 08:02 UTC
+generated_at: 2026-12-13 10:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://safe-c-project.github.io/
+    title: Memory safe C and C++, checked at compile time
+    score: 137
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=50873078
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50872798
+    title: 'Ask HN: What are you optimistic about?'
+    score: 94
+    comment_cnt: 151
+    comment_url: https://news.ycombinator.com/item?id=50872798
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
     title: Installing PWA just became way easier
     score: 161
