@@ -1,10 +1,31 @@
 date: '2026-12-13'
-generated_at: 2026-12-13 16:03 UTC
+generated_at: 2026-12-13 18:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/
+    title: I turned my hometown into a 144 km² open world by talking to an old Echo
+      Dot
+    score: 158
+    comment_cnt: 75
+    comment_url: https://news.ycombinator.com/item?id=50876644
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50876124
+    title: 'Ask HN: Best Podcasts of 2026?'
+    score: 30
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50876124
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/
     title: First Steps on a New Server
     score: 95
