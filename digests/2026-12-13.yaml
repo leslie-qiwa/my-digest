@@ -1,10 +1,31 @@
 date: '2026-12-13'
-generated_at: 2026-12-13 02:02 UTC
+generated_at: 2026-12-13 06:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage
+    title: Seagate has sold out all of next years HDD supply, raising prices to test
+      demand
+    score: 131
+    comment_cnt: 91
+    comment_url: https://news.ycombinator.com/item?id=50871734
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50869932
+    title: 'Ask HN: How unsafe are old devices?'
+    score: 49
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50869932
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://math.mit.edu/~drew/erh/
     title: OpenAI's proof of the Extended Riemann Hypothesis passes lean checks
     score: 150
