@@ -1,0 +1,67 @@
+date: '2026-12-13'
+generated_at: 2026-12-13 00:03 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://github.com/McFredward/TableTop-Beamer
+    title: 'TableTop-Beamer: Atmospheric projection mapping for tabletop board games'
+    score: 246
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50867196
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://science.caseyhandmer.com/alzheimers/
+    title: I found re-used images in Alzheimer's papers
+    score: 192
+    comment_cnt: 91
+    comment_url: https://news.ycombinator.com/item?id=50870018
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time
+    title: QEMU is wasting your time
+    score: 125
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50867684
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf
+    title: OpenAI claims a proof of Schanuel's conjecture [pdf]
+    score: 100
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50869920
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://no-slop-ui.dev/
+    title: 'Show HN: No Slop UI'
+    score: 86
+    comment_cnt: 63
+    comment_url: https://news.ycombinator.com/item?id=50865101
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://claude.com/pricing
+    title: Claude Ultra Plan now only 10x Pro
+    score: 54
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50869666
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
