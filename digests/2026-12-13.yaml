@@ -1,10 +1,20 @@
 date: '2026-12-13'
-generated_at: 2026-12-13 00:03 UTC
+generated_at: 2026-12-13 02:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://math.mit.edu/~drew/erh/
+    title: OpenAI's proof of the Extended Riemann Hypothesis passes lean checks
+    score: 150
+    comment_cnt: 94
+    comment_url: https://news.ycombinator.com/item?id=50870672
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/McFredward/TableTop-Beamer
     title: 'TableTop-Beamer: Atmospheric projection mapping for tabletop board games'
     score: 246
