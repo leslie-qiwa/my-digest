@@ -1,10 +1,71 @@
 date: '2026-12-14'
-generated_at: 2026-12-14 20:03 UTC
+generated_at: 2026-12-14 22:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://osaidefense.org/campaigns/stop-the-trace-act/
+    title: 'Tell Congress: No ID Checks for Open Models'
+    score: 318
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50892409
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://ethanmarcotte.com/wrote/no-home/
+    title: No home
+    score: 202
+    comment_cnt: 73
+    comment_url: https://news.ycombinator.com/item?id=50894248
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/
+    title: I cut GTA Online loading times by 70% (2021)
+    score: 177
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=50893962
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214
+    title: DeepSeek v4.1 Flash 1214 after an hour of use
+    score: 147
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50890044
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/
+    title: Microsoft says "Windows runs on WinUI" and shows off Apple's apps
+    score: 117
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50891433
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/
+    title: Agent Orange associated with higher myelodysplastic syndromes in Vietnam
+      vets
+    score: 89
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50892628
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://openai.com/index/meet-skydive/
     title: Skydive
     score: 300
