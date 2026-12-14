@@ -1,0 +1,27 @@
+date: '2026-12-14'
+generated_at: 2026-12-14 00:02 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://www.air.security/blog-posts/ai-hulud
+    title: 'AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading'
+    score: 89
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50879674
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://ajaychavda.com/blog/turn-off-superpowers-frontier-models
+    title: Opus and Sonnet keep breaking written rules in skills
+    score: 81
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50872677
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
