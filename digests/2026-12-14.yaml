@@ -1,10 +1,20 @@
 date: '2026-12-14'
-generated_at: 2026-12-14 02:02 UTC
+generated_at: 2026-12-14 04:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md
+    title: Native macOS on OnePlus Pad 2 Pro
+    score: 140
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50881180
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/
     title: 'Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026'
     score: 78
