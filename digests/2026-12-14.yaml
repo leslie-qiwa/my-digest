@@ -1,10 +1,52 @@
 date: '2026-12-14'
-generated_at: 2026-12-14 10:02 UTC
+generated_at: 2026-12-14 14:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://tadhglewis.dev/github-sponsors-not-paid/
+    title: GitHub Sponsors is still not paying thousands of dollars to open source
+      devs
+    score: 588
+    comment_cnt: 79
+    comment_url: https://news.ycombinator.com/item?id=50888574
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://api-docs.deepseek.com/zh-cn/updates/
+    title: DeepSeek-v4.1-Flash-1214
+    score: 399
+    comment_cnt: 179
+    comment_url: https://news.ycombinator.com/item?id=50889013
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/google-antigravity/antigravity-cli/issues/1641
+    title: 'Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background
+      task log'
+    score: 156
+    comment_cnt: 81
+    comment_url: https://news.ycombinator.com/item?id=50888073
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://firstthings.com/ai-is-not-intelligent/
+    title: AI Is Not Intelligent
+    score: 24
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50888819
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://tortillagit.org
     title: 'TortillaGit: TortoiseGit for Everyone!'
     score: 29
