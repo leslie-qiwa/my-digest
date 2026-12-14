@@ -1,10 +1,40 @@
 date: '2026-12-14'
-generated_at: 2026-12-14 18:04 UTC
+generated_at: 2026-12-14 20:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://openai.com/index/meet-skydive/
+    title: Skydive
+    score: 300
+    comment_cnt: 246
+    comment_url: https://news.ycombinator.com/item?id=50895017
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://gemini.google/overview/agent/
+    title: Gemini Agent
+    score: 176
+    comment_cnt: 96
+    comment_url: https://news.ycombinator.com/item?id=50893169
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/
+    title: NIH director says "Havana syndrome" research was manipulated, unethical
+    score: 67
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=50892557
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://slissner.com/posts/has-the-tech-industry-just-gone-mad/
     title: The tech industry is discarding fifty years of software engineering wisdom
     score: 75
