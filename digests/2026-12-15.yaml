@@ -1,10 +1,40 @@
 date: '2026-12-15'
-generated_at: 2026-12-15 18:02 UTC
+generated_at: 2026-12-15 20:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026
+    title: Haiku Activity and Contract Report, November 2026
+    score: 108
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50899849
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+    title: 'ChatGPT: Chat, Work and Codex now share usage limits'
+    score: 98
+    comment_cnt: 68
+    comment_url: https://news.ycombinator.com/item?id=50906936
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://twitter.com/JohannKurtz/status/2077113148524417439
+    title: Young adults are poor despite every metric which suggests otherwise
+    score: 59
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50899701
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/lostfnm/hotd0g
     title: Researcher releases iOS zero-day after no response from Apple
     score: 636
