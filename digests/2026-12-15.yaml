@@ -1,10 +1,30 @@
 date: '2026-12-15'
-generated_at: 2026-12-15 10:02 UTC
+generated_at: 2026-12-15 12:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://taggart-tech.com/edge/
+    title: 'Kill Your Darlings: Your Network Edge Needs to Go'
+    score: 131
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50899866
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf
+    title: Beal's Conjecture Solved [pdf]
+    score: 82
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=50902382
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://sarah.dev/blog/recalculating-how-we-use-webassembly/
     title: Recalculating How We Use WebAssembly
     score: 119
