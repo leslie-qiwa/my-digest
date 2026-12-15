@@ -1,10 +1,20 @@
 date: '2026-12-15'
-generated_at: 2026-12-15 06:03 UTC
+generated_at: 2026-12-15 10:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://sarah.dev/blog/recalculating-how-we-use-webassembly/
+    title: Recalculating How We Use WebAssembly
+    score: 119
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50891531
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://status.hashicorp.com
     title: HashiCorp HCP Terraform is still down after the weekend
     score: 600
