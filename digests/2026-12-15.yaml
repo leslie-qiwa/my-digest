@@ -1,10 +1,30 @@
 date: '2026-12-15'
-generated_at: 2026-12-15 12:03 UTC
+generated_at: 2026-12-15 14:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://jonathannen.com/principles-of-loop-engineering/
+    title: Principles of Loop Engineering
+    score: 147
+    comment_cnt: 77
+    comment_url: https://news.ycombinator.com/item?id=50903585
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://reotrucks.com/#lineup
+    title: REO reveals three different trucks under $29,000
+    score: 30
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50904434
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://taggart-tech.com/edge/
     title: 'Kill Your Darlings: Your Network Edge Needs to Go'
     score: 131
