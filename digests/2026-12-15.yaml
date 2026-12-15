@@ -1,10 +1,30 @@
 date: '2026-12-15'
-generated_at: 2026-12-15 16:03 UTC
+generated_at: 2026-12-15 18:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://github.com/lostfnm/hotd0g
+    title: Researcher releases iOS zero-day after no response from Apple
+    score: 636
+    comment_cnt: 262
+    comment_url: https://news.ycombinator.com/item?id=50906571
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50906074
+    title: 'Ask HN: How do I stop getting dumber'
+    score: 206
+    comment_cnt: 181
+    comment_url: https://news.ycombinator.com/item?id=50906074
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://nu-mcp.nubank.com.br/?lang=en
     title: Brazil's Nubank will provide an MCP server for AI agents
     score: 107
