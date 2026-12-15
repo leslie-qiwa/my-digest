@@ -1,10 +1,40 @@
 date: '2026-12-15'
-generated_at: 2026-12-15 20:02 UTC
+generated_at: 2026-12-15 22:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://go.dev/blog/llm-era
+    title: Go Contributions in the LLM Era
+    score: 246
+    comment_cnt: 68
+    comment_url: https://news.ycombinator.com/item?id=50905666
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://jo3-l.dev/posts/chonky-sdk/
+    title: The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
+    score: 129
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=50906767
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523
+    title: Meta is ripping books apart to scan them in bid to catch up with competitors
+    score: 53
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50908952
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026
     title: Haiku Activity and Contract Report, November 2026
     score: 108
