@@ -1,0 +1,48 @@
+date: '2026-12-15'
+generated_at: 2026-12-15 02:03 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0
+    title: GPUI Kit 1.0
+    score: 194
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50890140
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://rfd.shared.oxide.computer/rfd/0801
+    title: Technical Review at Oxide
+    score: 184
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50895419
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/ds-kimi/keytremor
+    title: 'MacBooks can feel what you type: read keystrokes from the built-in motion
+      sensor'
+    score: 181
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=50896804
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://mrlokans.work/posts/towards-a-more-secure-local-environment/
+    title: I got hacked and now treat local security with more care
+    score: 171
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=50895210
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
