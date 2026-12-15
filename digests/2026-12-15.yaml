@@ -1,10 +1,20 @@
 date: '2026-12-15'
-generated_at: 2026-12-15 02:03 UTC
+generated_at: 2026-12-15 04:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+    title: GPT-6.3 Astra is a beast at video creation and 3D modeling
+    score: 256
+    comment_cnt: 122
+    comment_url: https://news.ycombinator.com/item?id=50899404
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0
     title: GPUI Kit 1.0
     score: 194
