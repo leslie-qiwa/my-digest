@@ -1,0 +1,47 @@
+date: '2026-12-16'
+generated_at: 2026-12-16 00:02 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://docs.fly.io/sprites/sprites-2/overview
+    title: Sprites 2
+    score: 99
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50906969
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api
+    title: Browser in the Agent API
+    score: 86
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50905922
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
+    title: 'Lyria 4: Evolving music generation into co-production'
+    score: 62
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50908817
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/
+    title: AI Was Cheap Until We Couldn't Work Without It
+    score: 37
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=50911359
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
