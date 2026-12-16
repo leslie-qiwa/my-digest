@@ -1,10 +1,32 @@
 date: '2026-12-16'
-generated_at: 2026-12-16 10:02 UTC
+generated_at: 2026-12-16 12:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://github.com/cleett/amda
+    title: 'Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure
+      Rust)'
+    score: 177
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50906026
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/
+    title: 10 years after "stop training radiologists", AI fails 81-93% of full CT
+      reports
+    score: 126
+    comment_cnt: 77
+    comment_url: https://news.ycombinator.com/item?id=50917761
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/
     title: Way faster lossless compression with LLMs
     score: 134
