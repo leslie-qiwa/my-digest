@@ -1,10 +1,50 @@
 date: '2026-12-16'
-generated_at: 2026-12-16 16:02 UTC
+generated_at: 2026-12-16 18:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+    title: Gemini Titanium
+    score: 308
+    comment_cnt: 158
+    comment_url: https://news.ycombinator.com/item?id=50921547
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
+    title: Micron and Apple expand partnership with American-made memory
+    score: 224
+    comment_cnt: 84
+    comment_url: https://news.ycombinator.com/item?id=50920167
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/saadkamal/opensky
+    title: Opensky – Open-source alternative to OpenAI Skydive
+    score: 177
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=50920909
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.allstate.com/serviceupdate
+    title: Allstate has been attacked almost continuously by AI tools
+    score: 155
+    comment_cnt: 97
+    comment_url: https://news.ycombinator.com/item?id=50921788
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham
     title: BBC to be funded by £150 fee for all households
     score: 31
