@@ -1,10 +1,80 @@
 date: '2026-12-16'
-generated_at: 2026-12-16 18:04 UTC
+generated_at: 2026-12-16 20:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://annas-archive.gl/
+    title: The End of Anna's Archive
+    score: 501
+    comment_cnt: 96
+    comment_url: https://news.ycombinator.com/item?id=50924202
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://arxiv.org/abs/2612.23815
+    title: Decoupling the Unix Dynamic Linker from the C Library
+    score: 178
+    comment_cnt: 62
+    comment_url: https://news.ycombinator.com/item?id=50919789
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.fast.ai/posts/2026-12-09-problem-finding/
+    title: AI undermines decades of research on effective problem solving
+    score: 173
+    comment_cnt: 79
+    comment_url: https://news.ycombinator.com/item?id=50921804
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy
+    title: Why I believe Anthropic is not trustworthy
+    score: 111
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50922761
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50922488
+    title: Why is there such glee for AI subsuming humanity?
+    score: 101
+    comment_cnt: 150
+    comment_url: https://news.ycombinator.com/item?id=50922488
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://openai.com/index/dynamic-weird-machine-programming/
+    title: Dynamic Weird Machine Programming
+    score: 95
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50919046
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore
+    title: You won't find me on LinkedIn anymore
+    score: 54
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50923785
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
     title: Gemini Titanium
     score: 308
