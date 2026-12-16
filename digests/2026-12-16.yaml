@@ -1,10 +1,41 @@
 date: '2026-12-16'
-generated_at: 2026-12-16 06:02 UTC
+generated_at: 2026-12-16 08:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved
+    title: I don't want to brag but I solved cell phones in the classroom
+    score: 209
+    comment_cnt: 98
+    comment_url: https://news.ycombinator.com/item?id=50915069
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/rfgplk/fibmalloc
+    title: Fibmalloc, the new fastest general-purpose memory allocator
+    score: 170
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50907779
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/
+    title: Can AI models think creatively? Scientists fed them fake universes to find
+      out
+    score: 52
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50913292
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
     title: AI attack tools are making margin calls on tech debt
     score: 97
