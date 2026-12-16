@@ -1,10 +1,20 @@
 date: '2026-12-16'
-generated_at: 2026-12-16 12:03 UTC
+generated_at: 2026-12-16 14:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026
+    title: Elliptic Curve Discrete Logarithms in L[1/2] Time
+    score: 162
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50914594
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/cleett/amda
     title: 'Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure
       Rust)'
