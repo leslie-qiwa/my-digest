@@ -1,10 +1,30 @@
 date: '2026-12-16'
-generated_at: 2026-12-16 02:04 UTC
+generated_at: 2026-12-16 04:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://openintelligence.foundation/protect-open-models/
+    title: We call upon Congress to protect open source and open-weight A.I.
+    score: 450
+    comment_cnt: 209
+    comment_url: https://news.ycombinator.com/item?id=50913048
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50905886
+    title: 'Show HN: Dedalus Machines – Putting the E back in EC2'
+    score: 104
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50905886
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
     title: Gemini Decision 2
     score: 188
