@@ -1,10 +1,70 @@
 date: '2026-12-16'
-generated_at: 2026-12-16 20:05 UTC
+generated_at: 2026-12-16 22:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.ownyourphone.org/
+    title: Own Your Phone Initiative
+    score: 302
+    comment_cnt: 78
+    comment_url: https://news.ycombinator.com/item?id=50925154
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark
+    title: New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark
+    score: 191
+    comment_cnt: 77
+    comment_url: https://news.ycombinator.com/item?id=50922254
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
+    title: Tapping Don't Allow did not stop an app from accessing camera in iOS
+    score: 187
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50924548
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further
+    title: Missouri governor declares state of emergency over escalating cyber threats
+    score: 100
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50924605
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/
+    title: Toronto approves one-year data centre moratorium
+    score: 84
+    comment_cnt: 98
+    comment_url: https://news.ycombinator.com/item?id=50923141
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.anthropic.com/research/economic-index-december-2026-report
+    title: 'Anthropic Economic Index report: Undercurrents'
+    score: 45
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50923471
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://annas-archive.gl/
     title: The End of Anna's Archive
     score: 501
