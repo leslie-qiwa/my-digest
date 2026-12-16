@@ -1,10 +1,20 @@
 date: '2026-12-16'
-generated_at: 2026-12-16 00:02 UTC
+generated_at: 2026-12-16 02:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+    title: Gemini Decision 2
+    score: 188
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=50911482
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://docs.fly.io/sprites/sprites-2/overview
     title: Sprites 2
     score: 99
