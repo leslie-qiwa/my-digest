@@ -1,10 +1,20 @@
 date: '2026-12-16'
-generated_at: 2026-12-16 08:03 UTC
+generated_at: 2026-12-16 10:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/
+    title: Way faster lossless compression with LLMs
+    score: 134
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=50913660
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved
     title: I don't want to brag but I solved cell phones in the classroom
     score: 209
