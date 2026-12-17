@@ -1,10 +1,20 @@
 date: '2026-12-17'
-generated_at: 2026-12-17 08:04 UTC
+generated_at: 2026-12-17 10:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/
+    title: Reflections on xkcd's “Internet Friends”
+    score: 141
+    comment_cnt: 86
+    comment_url: https://news.ycombinator.com/item?id=50931374
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/
     title: Condemn Alpöge and Anthropic's anti-scientific behavior
     score: 248
