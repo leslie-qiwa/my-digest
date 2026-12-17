@@ -1,10 +1,30 @@
 date: '2026-12-17'
-generated_at: 2026-12-17 06:03 UTC
+generated_at: 2026-12-17 08:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/
+    title: Condemn Alpöge and Anthropic's anti-scientific behavior
+    score: 248
+    comment_cnt: 219
+    comment_url: https://news.ycombinator.com/item?id=50930674
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/
+    title: Some final thoughts for the students in my grad programming languages class
+    score: 98
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50921576
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://sebastian.io/blog/tracking-ios-storage-system-data
     title: What's using all my System Data on iOS?
     score: 164
