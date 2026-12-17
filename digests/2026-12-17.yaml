@@ -1,10 +1,90 @@
 date: '2026-12-17'
-generated_at: 2026-12-17 20:05 UTC
+generated_at: 2026-12-17 22:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://thijs.net/posts/epstein-files-unshredded
+    title: Unshredding the Epstein Files
+    score: 247
+    comment_cnt: 62
+    comment_url: https://news.ycombinator.com/item?id=50930817
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.seroundtable.com/google-search-login-30-results-42783.html
+    title: Google Search now forcing login after 30 results
+    score: 191
+    comment_cnt: 119
+    comment_url: https://news.ycombinator.com/item?id=50928360
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://go.dev/doc/go1.28
+    title: Go 1.28 Release Candidate is released
+    score: 133
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=50938897
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/
+    title: The case of the bug that caused network cards to catch fire
+    score: 93
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50932698
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.noahpinion.blog/p/bumbition
+    title: Bumbition – An alternative route to success in life
+    score: 92
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50932152
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/
+    title: WebKit Features for Safari 27.3
+    score: 76
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50938459
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://lwn.net/Articles/1102738/
+    title: The campaign to push Northstar web browser into Linux distributions
+    score: 70
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=50935927
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides
+    title: Superconductivity in high-pressure hydrides confirmed near the ice point
+    score: 65
+    comment_cnt: 70
+    comment_url: https://news.ycombinator.com/item?id=50927911
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
     title: Bill C-22's passage is a generational mistake
     score: 930
