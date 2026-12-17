@@ -1,10 +1,70 @@
 date: '2026-12-17'
-generated_at: 2026-12-17 18:05 UTC
+generated_at: 2026-12-17 20:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
+    title: Bill C-22's passage is a generational mistake
+    score: 930
+    comment_cnt: 255
+    comment_url: https://news.ycombinator.com/item?id=50936183
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://canarics.com/blog/google-suspended-our-gcp-project
+    title: Google suspended our whole GCP project on a suspected Gemini terms violation
+    score: 320
+    comment_cnt: 154
+    comment_url: https://news.ycombinator.com/item?id=50938539
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://mistral.ai/news/mistral-5/
+    title: Mistral 5 Nano and Flash
+    score: 276
+    comment_cnt: 139
+    comment_url: https://news.ycombinator.com/item?id=50940325
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.anthropic.com/conjectures
+    title: Claude Conjectures
+    score: 271
+    comment_cnt: 133
+    comment_url: https://news.ycombinator.com/item?id=50938868
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.bbc.com/news/articles/cq4gnn299rddo
+    title: US population sees sharp decline in growth as more leave country than enter
+    score: 129
+    comment_cnt: 140
+    comment_url: https://news.ycombinator.com/item?id=50938286
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.terra.security/blog/1leak-1password-autofill-leak
+    title: 1Password autofill leaked name, email and partial card numbers
+    score: 104
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=50939439
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp
     title: 'CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection'
     score: 157
