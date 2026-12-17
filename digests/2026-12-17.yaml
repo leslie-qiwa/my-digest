@@ -1,10 +1,30 @@
 date: '2026-12-17'
-generated_at: 2026-12-17 14:03 UTC
+generated_at: 2026-12-17 16:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://opencode.ai/changelog/v2.6.0
+    title: 'OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM'
+    score: 124
+    comment_cnt: 75
+    comment_url: https://news.ycombinator.com/item?id=50936753
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology
+    title: Christianity as an Alignment Technology
+    score: 55
+    comment_cnt: 105
+    comment_url: https://news.ycombinator.com/item?id=50935726
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative
     title: SDR32 – A Modern RTL-SDR Alternative
     score: 178
