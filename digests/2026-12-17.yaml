@@ -1,10 +1,30 @@
 date: '2026-12-17'
-generated_at: 2026-12-17 12:04 UTC
+generated_at: 2026-12-17 14:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative
+    title: SDR32 – A Modern RTL-SDR Alternative
+    score: 178
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50923155
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50933620
+    title: 'Ask HN: Anyone nervous we''ll see an explosion in cyber attacks over Christmas?'
+    score: 126
+    comment_cnt: 156
+    comment_url: https://news.ycombinator.com/item?id=50933620
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.pgbouncer.org/changelog.html#pgbouncer-126x
     title: PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
     score: 210
