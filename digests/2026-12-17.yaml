@@ -1,0 +1,37 @@
+date: '2026-12-17'
+generated_at: 2026-12-17 00:02 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://redis.io/blog/security-incident-redis-development-systems-122026/
+    title: 'Redis confirms breach: 8.4 MB of backups from 26 customer databases taken'
+    score: 226
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=50923985
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+    title: Gemini Live 1 and Gemini Live Duplex 1
+    score: 203
+    comment_cnt: 82
+    comment_url: https://news.ycombinator.com/item?id=50925298
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html
+    title: Further theorems beyond the 41 dropped by Alpöge–Anon–Claude
+    score: 121
+    comment_cnt: 75
+    comment_url: https://news.ycombinator.com/item?id=50924467
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
