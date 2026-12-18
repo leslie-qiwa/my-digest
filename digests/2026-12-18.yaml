@@ -1,10 +1,41 @@
 date: '2026-12-18'
-generated_at: 2026-12-18 18:05 UTC
+generated_at: 2026-12-18 20:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://chalmovsky.com/posts/contabo
+    title: Contabo got pwned. How bad is it? They'd like to know too
+    score: 269
+    comment_cnt: 61
+    comment_url: https://news.ycombinator.com/item?id=50951711
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959
+    title: The Future of Libjpeg-Turbo
+    score: 154
+    comment_cnt: 73
+    comment_url: https://news.ycombinator.com/item?id=50951802
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/
+    title: An attack with explosive drones in Colombia on Tuesday left more than 50
+      injured
+    score: 77
+    comment_cnt: 99
+    comment_url: https://news.ycombinator.com/item?id=50954298
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
     title: Gemini Helium
     score: 239
