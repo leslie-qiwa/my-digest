@@ -1,10 +1,90 @@
 date: '2026-12-18'
-generated_at: 2026-12-18 10:02 UTC
+generated_at: 2026-12-18 14:08 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blog.magnolia-ca.eu/hello/
+    title: Magnolia, a free post-quantum CA operated in Europe
+    score: 423
+    comment_cnt: 62
+    comment_url: https://news.ycombinator.com/item?id=50942178
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://enshittification.peng.ly/
+    title: 'Show HN: Everything Is Shit Now'
+    score: 350
+    comment_cnt: 156
+    comment_url: https://news.ycombinator.com/item?id=50950460
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328
+    title: IP address retention by ISPs approved in Germany
+    score: 235
+    comment_cnt: 174
+    comment_url: https://news.ycombinator.com/item?id=50950000
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://hamel.dev/blog/posts/benchmarks/
+    title: Lies, Damned Lies, and AI Benchmarks
+    score: 206
+    comment_cnt: 79
+    comment_url: https://news.ycombinator.com/item?id=50948647
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/web-casa/divemakeup
+    title: Open-source ~30 MB Go alternative to OpenAI Skydive
+    score: 176
+    comment_cnt: 89
+    comment_url: https://news.ycombinator.com/item?id=50947359
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://livingmechanisms.com/blog/piaf-in-shenzhen/
+    title: My first hardware project in Shenzhen
+    score: 158
+    comment_cnt: 69
+    comment_url: https://news.ycombinator.com/item?id=50946561
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://arxiv.org/abs/2612.28743
+    title: What Should Students of Machine Learning Still Learn?
+    score: 56
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50948271
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/
+    title: I almost got banned from Hacker News (2022)
+    score: 40
+    comment_cnt: 63
+    comment_url: https://news.ycombinator.com/item?id=50948607
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://news.ycombinator.com/item?id=50936177
     title: 'Ask HN: Google disabled my company''s billing mail out of the blue'
     score: 713
@@ -105,3 +185,97 @@ feeds:
     summary_zh: ''
     content_file: ''
     summary: ''
+- id: golang-weekly
+  label: Golang Weekly
+  provider: rss_newsletter
+  items:
+  - url: https://golangweekly.com/link/194534/rss
+    title: Go's New Rules for Contributing in the LLM Era
+    summary: 🤖 — 'Casual' contributions to Go have tripled year on year, with only
+      30% making it in. With AI use rising generally, the Go team has come up with
+      an official policy that's so pragmatic and balanced I suspect it will be adopted
+      more widely.
+    score: 0
+    tags: []
+    source: go.dev
+    domain: go.dev
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194537/rss
+    title: Go 1.28 Release Candidate 1
+    summary: The first release candidate of Go 1.28 has been released, and the draft
+      release notes now begin with a tour of what's set to land in February. Builds
+      are 'typically about 20% faster', composite literals can drop their type (when
+      Go can infer it), and more.
+    score: 0
+    tags: []
+    source: go.dev
+    domain: go.dev
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194553/rss
+    title: 'shadcn-templ: Customizable UI Components for Go and templ'
+    summary: 2. — Featured in March as templUI, the project has since been renamed
+      and provides a suite of shadcn/ui-like Tailwind-based UI components and themes
+      you can drop into your Go webapps.
+    score: 0
+    tags: []
+    source: shadcn-templ.com
+    domain: shadcn-templ.com
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194556/rss
+    title: 'Laravel Go: PHP''s Popular Framework Comes to Go'
+    summary: 4. — We mentioned it just two weeks ago, but bringing the conventions
+      of the popular PHP framework to Go (and Rust!) is already one of the year's
+      biggest launches. It's still early days, but v0.4 was released this week.
+    score: 0
+    tags: []
+    source: laravel.com
+    domain: laravel.com
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194558/rss
+    title: Compile-Time OpenTelemetry Instrumentation for Go
+    summary: 5. — OpenTelemetry's compile-time instrumentation for Go went stable
+      this year. It uses -toolexec to inject telemetry at build time, with no need
+      for manually written instrumentation or eBPF agents.
+    score: 0
+    tags: []
+    source: opentelemetry.io
+    domain: opentelemetry.io
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194564/rss
+    title: 'witr: Why Is This Running?'
+    summary: 7. — Give witr a process name, PID, or TCP port and it can tell you how
+      and why that process came to be running on your system, with a TUI mode for
+      browsing too.
+    score: 0
+    tags: []
+    source: github.com
+    domain: github.com
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194567/rss
+    title: Bubble Tea, Lip Gloss, and Bubbles v2
+    summary: 9. — In February, Charm's ecosystem of TUI tooling took a synchronized
+      jump up to version 2, with Bubble Tea gaining its faster 'Cursed Renderer'.
+    score: 0
+    tags: []
+    source: charm.land
+    domain: charm.land
+    summary_zh: ''
+    content_file: ''
+  - url: https://golangweekly.com/link/194568/rss
+    title: 'TinyGo 0.41: Go 1.26 Support, ESP32 Wireless, and More'
+    summary: 10. — April's 'big release' of the "Go compiler for small places" brought
+      Go 1.26 support, wireless networking on ESP32, and the ability to compile the
+      now Go-based TypeScript 7. More releases have followed, with v0.45 being the
+      latest.
+    score: 0
+    tags: []
+    source: tinygo.org
+    domain: tinygo.org
+    summary_zh: ''
+    content_file: ''
