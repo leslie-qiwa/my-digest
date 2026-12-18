@@ -1,10 +1,41 @@
 date: '2026-12-18'
-generated_at: 2026-12-18 20:02 UTC
+generated_at: 2026-12-18 22:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://therecord.media/british-tax-agency-hacked-and-never-told-victims
+    title: British tax agency was hacked and never told 8.5M people their data was
+      stolen
+    score: 246
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50955223
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/tczajka/slow-sort
+    title: GCC, Clang and Rust string sorting is quadratically slow
+    score: 110
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50946046
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.cockroachlabs.com/blog/source-code-protection/
+    title: New versions of CockroachDB are going to be closed source
+    score: 68
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50957123
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://chalmovsky.com/posts/contabo
     title: Contabo got pwned. How bad is it? They'd like to know too
     score: 269
