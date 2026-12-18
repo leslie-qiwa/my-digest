@@ -1,10 +1,40 @@
 date: '2026-12-18'
-generated_at: 2026-12-18 06:03 UTC
+generated_at: 2026-12-18 10:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=50936177
+    title: 'Ask HN: Google disabled my company''s billing mail out of the blue'
+    score: 713
+    comment_cnt: 284
+    comment_url: https://news.ycombinator.com/item?id=50936177
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/jonathanmuller/NoModem
+    title: 'NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card'
+    score: 213
+    comment_cnt: 61
+    comment_url: https://news.ycombinator.com/item?id=50947421
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://mojolang.org/releases/v1.3.0/
+    title: Mojo v1.3.0
+    score: 148
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=50940786
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://support.google.com/mail/answer/17101213?hl=en
     title: Gmail "Send as" for third-party accounts is staying
     score: 184
