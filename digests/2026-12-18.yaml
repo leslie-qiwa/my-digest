@@ -1,10 +1,20 @@
 date: '2026-12-18'
-generated_at: 2026-12-18 14:08 UTC
+generated_at: 2026-12-18 16:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=50950472
+    title: 'Ask HN: Should HN have its own /meet page?'
+    score: 161
+    comment_cnt: 83
+    comment_url: https://news.ycombinator.com/item?id=50950472
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.magnolia-ca.eu/hello/
     title: Magnolia, a free post-quantum CA operated in Europe
     score: 423
