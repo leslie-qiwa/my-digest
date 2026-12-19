@@ -1,10 +1,30 @@
 date: '2026-12-19'
-generated_at: 2026-12-19 04:02 UTC
+generated_at: 2026-12-19 06:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://weirdware.io/aurora/cyberpunk-performance.html
+    title: Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
+    score: 133
+    comment_cnt: 80
+    comment_url: https://news.ycombinator.com/item?id=50960211
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://dev.meta.ai/models/muse-video
+    title: Muse Video 2
+    score: 81
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=50960160
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.anthropic.com/news/expanding-safeguards-ai-research
     title: Expanding our safeguards on AI research
     score: 106
