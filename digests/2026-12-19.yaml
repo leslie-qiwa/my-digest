@@ -1,10 +1,30 @@
 date: '2026-12-19'
-generated_at: 2026-12-19 18:02 UTC
+generated_at: 2026-12-19 20:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/
+    title: Self-hosting your own media considered harmful according to YouTube (2025)
+    score: 196
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50966333
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662
+    title: 1Password to stop using Linux devices after fake job interview led to breach
+    score: 96
+    comment_cnt: 90
+    comment_url: https://news.ycombinator.com/item?id=50965782
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/the-shop/mitnc
     title: Mitnc – MIT for everyone except Anthropic license
     score: 502
