@@ -1,10 +1,20 @@
 date: '2026-12-19'
-generated_at: 2026-12-19 02:03 UTC
+generated_at: 2026-12-19 04:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.anthropic.com/news/expanding-safeguards-ai-research
+    title: Expanding our safeguards on AI research
+    score: 106
+    comment_cnt: 62
+    comment_url: https://news.ycombinator.com/item?id=50960304
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://dev.meta.ai/models/muse-glimmer
     title: Muse Glimmer 1.5
     score: 310
