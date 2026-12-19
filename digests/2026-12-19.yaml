@@ -1,10 +1,30 @@
 date: '2026-12-19'
-generated_at: 2026-12-19 06:03 UTC
+generated_at: 2026-12-19 08:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=50960937
+    title: 'Ask HN: How can one help improve open models?'
+    score: 186
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=50960937
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://opendingo.com/research/2026-11-popular-websites
+    title: 42% of websites that accepted "Reject all" still loaded trackers
+    score: 146
+    comment_cnt: 60
+    comment_url: https://news.ycombinator.com/item?id=50961743
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://weirdware.io/aurora/cyberpunk-performance.html
     title: Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
     score: 133
