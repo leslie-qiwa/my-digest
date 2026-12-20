@@ -1,10 +1,20 @@
 date: '2026-12-20'
-generated_at: 2026-12-20 16:03 UTC
+generated_at: 2026-12-20 18:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html
+    title: It's already too late
+    score: 326
+    comment_cnt: 281
+    comment_url: https://news.ycombinator.com/item?id=50978627
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://news.ycombinator.com/item?id=50975131
     title: 'Show HN: A web browser for going down rabbit holes'
     score: 209
