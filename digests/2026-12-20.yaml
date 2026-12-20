@@ -1,10 +1,30 @@
 date: '2026-12-20'
-generated_at: 2026-12-20 12:03 UTC
+generated_at: 2026-12-20 14:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://quin.fyi/posts/what-code-looks-like.html
+    title: What code looks like when you're blind
+    score: 418
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=50965110
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/LEXUGE/robotic
+    title: Block Anthropic traffic from your websites
+    score: 283
+    comment_cnt: 145
+    comment_url: https://news.ycombinator.com/item?id=50976255
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://colinhacks.com/essays/typescript-content-mappers
     title: TypeScript's new Content Mapper API is a big deal
     score: 215
