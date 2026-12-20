@@ -1,0 +1,37 @@
+date: '2026-12-20'
+generated_at: 2026-12-20 00:01 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://news.ycombinator.com/item?id=50968901
+    title: 'Tell HN: LinkedIn is resorting to fraud to sell premium'
+    score: 334
+    comment_cnt: 59
+    comment_url: https://news.ycombinator.com/item?id=50968901
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+    title: Don't Pay Claude API Rates
+    score: 209
+    comment_cnt: 87
+    comment_url: https://news.ycombinator.com/item?id=50971112
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege
+    title: SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say
+    score: 172
+    comment_cnt: 90
+    comment_url: https://news.ycombinator.com/item?id=50968279
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
