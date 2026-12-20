@@ -1,10 +1,20 @@
 date: '2026-12-20'
-generated_at: 2026-12-20 20:02 UTC
+generated_at: 2026-12-20 22:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html
+    title: Eating blueberries increases blood flow to brain regions linked to cognition
+    score: 150
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=50978800
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://news.ycombinator.com/item?id=50977627
     title: 'Ask HN: What are your predictions for 2027?'
     score: 137
