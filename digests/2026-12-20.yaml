@@ -1,10 +1,20 @@
 date: '2026-12-20'
-generated_at: 2026-12-20 18:02 UTC
+generated_at: 2026-12-20 20:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=50977627
+    title: 'Ask HN: What are your predictions for 2027?'
+    score: 137
+    comment_cnt: 234
+    comment_url: https://news.ycombinator.com/item?id=50977627
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html
     title: It's already too late
     score: 326
