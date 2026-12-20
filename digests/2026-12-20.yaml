@@ -1,10 +1,30 @@
 date: '2026-12-20'
-generated_at: 2026-12-20 14:03 UTC
+generated_at: 2026-12-20 16:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=50975131
+    title: 'Show HN: A web browser for going down rabbit holes'
+    score: 209
+    comment_cnt: 112
+    comment_url: https://news.ycombinator.com/item?id=50975131
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50977135
+    title: Future of AI
+    score: 60
+    comment_cnt: 88
+    comment_url: https://news.ycombinator.com/item?id=50977135
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://quin.fyi/posts/what-code-looks-like.html
     title: What code looks like when you're blind
     score: 418
