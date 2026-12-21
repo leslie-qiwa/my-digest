@@ -1,10 +1,30 @@
 date: '2026-12-21'
-generated_at: 2026-12-21 02:03 UTC
+generated_at: 2026-12-21 04:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://verne.sh/goodbye-anthropic/
+    title: Goodbye, Anthropic
+    score: 504
+    comment_cnt: 253
+    comment_url: https://news.ycombinator.com/item?id=50983207
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://danclark.org/blog/anthropic-verified-ai-guardrails
+    title: 'Anthropic''s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography'
+    score: 256
+    comment_cnt: 70
+    comment_url: https://news.ycombinator.com/item?id=50983657
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/deepseek-ai/3fs
     title: '3FS: High Performance Distributed Filesystem'
     score: 255
