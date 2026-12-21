@@ -1,10 +1,80 @@
 date: '2026-12-21'
-generated_at: 2026-12-21 18:03 UTC
+generated_at: 2026-12-21 20:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://pi.dev/roam
+    title: Pi Roam
+    score: 404
+    comment_cnt: 119
+    comment_url: https://news.ycombinator.com/item?id=50993391
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=50993690
+    title: 'Ask HN: So, where is all the improvement?'
+    score: 205
+    comment_cnt: 211
+    comment_url: https://news.ycombinator.com/item?id=50993690
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.darktable.org/2026/12/darktable-5.8.0-released/
+    title: Darktable 5.8.0
+    score: 194
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50991037
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+    title: Opus 5.6 and Sonnet 5.6
+    score: 193
+    comment_cnt: 88
+    comment_url: https://news.ycombinator.com/item?id=50995718
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+    title: 4k malicious agent skills on skills.sh deliver a Windows infostealer
+    score: 188
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=50992330
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://antigravity.google/blog/antigravity-mobile/
+    title: Google Antigravity on Android and iOS
+    score: 130
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=50994007
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/
+    title: The Psychological Operation of Sentient Artificial Intelligence
+    score: 33
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=50991354
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://openai.com/index/gpt-ada-physics/
     title: GPT‑Ada helps physicists make progress on decades-old problems
     score: 230
