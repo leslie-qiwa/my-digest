@@ -1,10 +1,31 @@
 date: '2026-12-21'
-generated_at: 2026-12-21 04:02 UTC
+generated_at: 2026-12-21 06:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+    title: Anthropic to block Claude from being used to pretrain new AI models
+    score: 324
+    comment_cnt: 59
+    comment_url: https://news.ycombinator.com/item?id=50984048
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned
+    title: 'EY study: 58% employees say checking the output of AI agents takes more
+      effort'
+    score: 165
+    comment_cnt: 79
+    comment_url: https://news.ycombinator.com/item?id=50984235
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://verne.sh/goodbye-anthropic/
     title: Goodbye, Anthropic
     score: 504
