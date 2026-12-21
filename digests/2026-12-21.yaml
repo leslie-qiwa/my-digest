@@ -1,10 +1,20 @@
 date: '2026-12-21'
-generated_at: 2026-12-21 08:02 UTC
+generated_at: 2026-12-21 14:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/
+    title: Working on Servo and improving the web platform for everyone
+    score: 217
+    comment_cnt: 59
+    comment_url: https://news.ycombinator.com/item?id=50988234
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661
     title: Multiple Bangladeshi banks suspend digital services to address cyberattack
       risks
