@@ -1,10 +1,40 @@
 date: '2026-12-22'
-generated_at: 2026-12-22 06:03 UTC
+generated_at: 2026-12-22 08:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://simonwillison.net/2026/Dec/21/claude-5-6/
+    title: Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+    score: 365
+    comment_cnt: 61
+    comment_url: https://news.ycombinator.com/item?id=50999634
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51000903
+    title: Anthropic and Opus 5.6 safeguards block researching your own family tree
+    score: 319
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=51000903
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford
+    title: Lost John le Carré novella featuring George Smiley discovered in Oxford
+    score: 141
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=50994499
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://kevinnbass.github.io/anthropic-network-money-congress/
     title: Sitting Congress members have ties to Anthropic
     score: 217
