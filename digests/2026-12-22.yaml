@@ -1,10 +1,40 @@
 date: '2026-12-22'
-generated_at: 2026-12-22 08:03 UTC
+generated_at: 2026-12-22 12:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=51002983
+    title: I'm canceling my Anthropic Max subscription
+    score: 481
+    comment_cnt: 125
+    comment_url: https://news.ycombinator.com/item?id=51002983
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51004044
+    title: 'Ask HN: Any way we could have an additional, non-AI frontpage?'
+    score: 325
+    comment_cnt: 136
+    comment_url: https://news.ycombinator.com/item?id=51004044
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/apple/container
+    title: Apple Container (2025)
+    score: 227
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=50999318
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://simonwillison.net/2026/Dec/21/claude-5-6/
     title: Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
     score: 365
