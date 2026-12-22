@@ -1,10 +1,20 @@
 date: '2026-12-22'
-generated_at: 2026-12-22 18:03 UTC
+generated_at: 2026-12-22 20:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=51005488
+    title: 'Ask HN: Who is still coding and why?'
+    score: 28
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51005488
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://mistral.ai/news/mistral-discovery/
     title: 'Mistral Discovery: Frontier AI in the hands of scientists'
     score: 483
