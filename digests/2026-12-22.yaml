@@ -1,10 +1,51 @@
 date: '2026-12-22'
-generated_at: 2026-12-22 00:01 UTC
+generated_at: 2026-12-22 04:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://commontraces.org/
+    title: Upload your agent logs to accelerate open-source LLM research
+    score: 530
+    comment_cnt: 68
+    comment_url: https://news.ycombinator.com/item?id=50996047
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.kimi.ai/blog/kimi-k3-2-flash
+    title: Kimi K3.2 Flash
+    score: 215
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=51000756
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months
+    title: Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest
+      known
+    score: 190
+    comment_cnt: 68
+    comment_url: https://news.ycombinator.com/item?id=50998128
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://mutable.cc/blog/deepseek-is-crushing-anthropic/
+    title: DeepSeek prices may be causing Anthropic to influence government regulations
+    score: 136
+    comment_cnt: 68
+    comment_url: https://news.ycombinator.com/item?id=51000839
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/
     title: Nvidia and SpaceXSI Join the Frontier Model Forum
     score: 93
