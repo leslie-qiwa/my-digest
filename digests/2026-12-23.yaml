@@ -1,10 +1,20 @@
 date: '2026-12-23'
-generated_at: 2026-12-23 00:02 UTC
+generated_at: 2026-12-23 02:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://jaronpate.com/writing/2026/letting-go
+    title: letting go of an identity
+    score: 60
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51016339
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://skepticalscience.com/ai-worse-for-climate.html
     title: AI is worse for the climate than previously known
     score: 208
