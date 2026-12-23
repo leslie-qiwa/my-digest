@@ -1,10 +1,90 @@
 date: '2026-12-23'
-generated_at: 2026-12-23 12:04 UTC
+generated_at: 2026-12-23 16:06 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://github.com/minimaxir/hacker-news-undocumented
+    title: Undocumented Hacker News Features
+    score: 291
+    comment_cnt: 84
+    comment_url: https://news.ycombinator.com/item?id=51022690
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+    title: Claude 5.6 kills guaranteed JSON outputs and bills you when it fails
+    score: 179
+    comment_cnt: 60
+    comment_url: https://news.ycombinator.com/item?id=51022703
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://bitblueten.de/posts/2026-01-24-github-ipv6/
+    title: Using GitHub from IPv6-only hosts
+    score: 131
+    comment_cnt: 60
+    comment_url: https://news.ycombinator.com/item?id=51019417
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/xyproto/tinyhat
+    title: Tiny Hat Linux – the new distro for old computers
+    score: 114
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=51016887
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/
+    title: The Langlands Lab
+    score: 114
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51020661
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51021542
+    title: 'Ask HN: What is your experience with DeepSeek harness?'
+    score: 103
+    comment_cnt: 80
+    comment_url: https://news.ycombinator.com/item?id=51021542
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/
+    title: The Great AI Freakout Is Coming
+    score: 100
+    comment_cnt: 164
+    comment_url: https://news.ycombinator.com/item?id=51022760
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/
+    title: 'WLBR is born: help us fund GIMP'
+    score: 91
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51018319
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
     title: Moonshot Kimi 3.2 Flash
     score: 209
