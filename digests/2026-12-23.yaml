@@ -1,10 +1,41 @@
 date: '2026-12-23'
-generated_at: 2026-12-23 16:06 UTC
+generated_at: 2026-12-23 18:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://huggingface.co/zai-org/GLM-5.4
+    title: GLM-5.4 Weights Released
+    score: 262
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51023701
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/erfanzar/inferrex
+    title: 'Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23
+      GiB'
+    score: 220
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=51022963
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://yle.fi/a/74-20263893
+    title: Air Force shoots down probable drone suspected of violating Finnish airspace
+    score: 129
+    comment_cnt: 99
+    comment_url: https://news.ycombinator.com/item?id=51023153
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/minimaxir/hacker-news-undocumented
     title: Undocumented Hacker News Features
     score: 291
