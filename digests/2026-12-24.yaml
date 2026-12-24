@@ -1,10 +1,20 @@
 date: '2026-12-24'
-generated_at: 2026-12-24 10:02 UTC
+generated_at: 2026-12-24 12:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://pion.ly/blog/the-tragedy-of-webrtc/
+    title: The Tragedy of WebRTC
+    score: 141
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=51029680
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.fermionresearch.com/research/neutrino-2/
     title: 'Neutrino-2: Frontier 26B Reasoning in 4.8 GB'
     score: 300
