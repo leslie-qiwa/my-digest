@@ -1,0 +1,37 @@
+date: '2026-12-24'
+generated_at: 2026-12-24 00:01 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://news.ycombinator.com/item?id=51027707
+    title: 'Tell HN: OpenAI is nerfing their models too, even with Daybreak'
+    score: 327
+    comment_cnt: 145
+    comment_url: https://news.ycombinator.com/item?id=51027707
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
+    title: Firecracker vs. GVisor for AI Agent Sandboxes
+    score: 97
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51028083
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/
+    title: Anthropic's "shadow company" of AI agents
+    score: 84
+    comment_cnt: 69
+    comment_url: https://news.ycombinator.com/item?id=51028795
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
