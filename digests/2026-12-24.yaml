@@ -1,10 +1,31 @@
 date: '2026-12-24'
-generated_at: 2026-12-24 20:02 UTC
+generated_at: 2026-12-24 22:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://github.com/openai/codex/issues/70477
+    title: OpenAI Codex now refuses to compose original music via MIDI, notation,
+      and code
+    score: 245
+    comment_cnt: 77
+    comment_url: https://news.ycombinator.com/item?id=51042083
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html
+    title: An Ode to Header Files
+    score: 75
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=51041097
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness
     title: The hard problem of consciousness doesn't correlate with anything
     score: 44
