@@ -1,10 +1,40 @@
 date: '2026-12-24'
-generated_at: 2026-12-24 16:03 UTC
+generated_at: 2026-12-24 18:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=51039205
+    title: 'Tell HN: Merry Christmas'
+    score: 309
+    comment_cnt: 80
+    comment_url: https://news.ycombinator.com/item?id=51039205
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
+    title: An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs
+    score: 192
+    comment_cnt: 88
+    comment_url: https://news.ycombinator.com/item?id=51039008
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51039208
+    title: 'Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?'
+    score: 87
+    comment_cnt: 91
+    comment_url: https://news.ycombinator.com/item?id=51039208
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
     title: Samsung moves SmartThings API access behind paywall
     score: 193
