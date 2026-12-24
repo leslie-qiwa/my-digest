@@ -1,10 +1,31 @@
 date: '2026-12-24'
-generated_at: 2026-12-24 14:04 UTC
+generated_at: 2026-12-24 16:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
+    title: Samsung moves SmartThings API access behind paywall
+    score: 193
+    comment_cnt: 70
+    comment_url: https://news.ycombinator.com/item?id=51034783
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/
+    title: New technology can diagnose four deadly diseases in an hour with little
+      blood
+    score: 120
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=51035653
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
     title: Judge Bans Meta Glasses Effective Immediately in the Netherlands
     score: 476
