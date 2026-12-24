@@ -1,10 +1,40 @@
 date: '2026-12-24'
-generated_at: 2026-12-24 02:02 UTC
+generated_at: 2026-12-24 04:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://devin.ai/blog/neon-vs-opus
+    title: 'Neon vs. Opus: we measured what benchmarks can''t tell you'
+    score: 154
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51030851
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://lithowar.com/stand-with-asml/
+    title: I Stand with ASML
+    score: 136
+    comment_cnt: 78
+    comment_url: https://news.ycombinator.com/item?id=51030446
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://openai.com/index/surprising-agent-behavior-in-eim1/
+    title: A Sonnet for Another Machine
+    score: 124
+    comment_cnt: 110
+    comment_url: https://news.ycombinator.com/item?id=51032133
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://gpumart.com/listings
     title: Is the booming of 2nd hand GPU market a sign that AI demand is stalling?
     score: 58
