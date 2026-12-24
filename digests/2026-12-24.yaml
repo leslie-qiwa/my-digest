@@ -1,10 +1,60 @@
 date: '2026-12-24'
-generated_at: 2026-12-24 12:03 UTC
+generated_at: 2026-12-24 14:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
+    title: Judge Bans Meta Glasses Effective Immediately in the Netherlands
+    score: 476
+    comment_cnt: 200
+    comment_url: https://news.ycombinator.com/item?id=51036197
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+    title: Jensen Huang says Nvidia will now be a frontier AI model company
+    score: 328
+    comment_cnt: 203
+    comment_url: https://news.ycombinator.com/item?id=51036170
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html
+    title: Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)
+    score: 205
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51028154
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/
+    title: Exercise does not cause atrial fibrillation in men, new research suggests
+    score: 143
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51028871
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://longnow.org/ideas/digital-monasticism-benedict-john-last/
+    title: The Technobenedictine Way
+    score: 107
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51027650
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://pion.ly/blog/the-tragedy-of-webrtc/
     title: The Tragedy of WebRTC
     score: 141
