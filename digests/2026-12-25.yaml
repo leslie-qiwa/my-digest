@@ -1,10 +1,20 @@
 date: '2026-12-25'
-generated_at: 2026-12-25 16:02 UTC
+generated_at: 2026-12-25 18:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793
+    title: Found a backdoor on my NixOS laptop
+    score: 306
+    comment_cnt: 177
+    comment_url: https://news.ycombinator.com/item?id=51050196
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://grugbrain.dev/
     title: The Grug Brained Developer
     score: 279
