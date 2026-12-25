@@ -1,10 +1,30 @@
 date: '2026-12-25'
-generated_at: 2026-12-25 20:02 UTC
+generated_at: 2026-12-25 22:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://freenet.org/about/news/freenet-1-0/
+    title: Freenet 1.0
+    score: 414
+    comment_cnt: 141
+    comment_url: https://news.ycombinator.com/item?id=51052051
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://typesafe.ai/blog/jev-1-16
+    title: Jev 1.16
+    score: 101
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51052794
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://crypto.news/coinbase-confirms-corporate-funds-theft/
     title: Coinbase Hack – $80M+ Stolen
     score: 223
