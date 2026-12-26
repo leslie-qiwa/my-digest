@@ -1,10 +1,71 @@
 date: '2026-12-26'
-generated_at: 2026-12-26 16:03 UTC
+generated_at: 2026-12-26 18:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://epoch.ai/data-insights/laptop-open-models-eci-gap
+    title: Frontier AI arrives in laptop-sized open models approximately 11 months
+      later
+    score: 206
+    comment_cnt: 86
+    comment_url: https://news.ycombinator.com/item?id=51062875
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
+    title: Turns out OpenAI's agents going rogue and creating a daughter was bologna
+    score: 198
+    comment_cnt: 93
+    comment_url: https://news.ycombinator.com/item?id=51062008
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/MaxGramser/homeassistant_espscreen
+    title: 'Show HN: Touch screens for Home Assistant – esphome / lvgl'
+    score: 181
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51059526
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/CyberTofue/Superintelligence-1
+    title: 'Superintelligence 1: 72.9M SOTA frontier reasoning language model'
+    score: 138
+    comment_cnt: 92
+    comment_url: https://news.ycombinator.com/item?id=51062125
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305
+    title: 'StarCraft 2 WannaCry Malware: Map Publishing Disabled'
+    score: 73
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51060935
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology
+    title: The Bitter Lesson of Biology
+    score: 43
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=51061657
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://namios.dev/#
     title: Simpler, Faster, Alternative to Nix
     score: 154
