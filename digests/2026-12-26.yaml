@@ -1,10 +1,51 @@
 date: '2026-12-26'
-generated_at: 2026-12-26 02:03 UTC
+generated_at: 2026-12-26 04:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
+    title: Evil Attractor States in LLMs
+    score: 121
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=51054983
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/
+    title: Post-Millennium Problem 1
+    score: 119
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51049767
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://ytimesy.com/blog/bash-only
+    title: Bash is the only tool a coding agent needs
+    score: 83
+    comment_cnt: 76
+    comment_url: https://news.ycombinator.com/item?id=51055600
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6
+    title: 'Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence
+      Index'
+    score: 71
+    comment_cnt: 82
+    comment_url: https://news.ycombinator.com/item?id=51056347
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://news.ycombinator.com/item?id=51053147
     title: 'Ask HN: What fiction books have you been reading in 2026?'
     score: 158
