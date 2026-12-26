@@ -1,10 +1,60 @@
 date: '2026-12-26'
-generated_at: 2026-12-26 00:02 UTC
+generated_at: 2026-12-26 02:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=51053147
+    title: 'Ask HN: What fiction books have you been reading in 2026?'
+    score: 158
+    comment_cnt: 328
+    comment_url: https://news.ycombinator.com/item?id=51053147
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era
+    title: End of an Era
+    score: 149
+    comment_cnt: 141
+    comment_url: https://news.ycombinator.com/item?id=51054158
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0
+    title: Ladybird 2026.52.0 (alpha); password manager improvements, among others
+    score: 131
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51049698
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/daedlock/hyperbox
+    title: 'Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows'
+    score: 119
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=51053511
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/
+    title: A proposal for a new KDE design system
+    score: 108
+    comment_cnt: 63
+    comment_url: https://news.ycombinator.com/item?id=51046184
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://news.ycombinator.com/item?id=51050983
     title: 'Ask HN: Christmas HN Edition?'
     score: 133
