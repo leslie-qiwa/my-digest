@@ -1,0 +1,47 @@
+date: '2026-12-26'
+generated_at: 2026-12-26 00:02 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://news.ycombinator.com/item?id=51050983
+    title: 'Ask HN: Christmas HN Edition?'
+    score: 133
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=51050983
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://austinhenley.com/blog/challengingprojects.html
+    title: Challenging projects every programmer should try (2019)
+    score: 106
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=51052301
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://pixelart.studio/
+    title: 'Show HN: Open-source Pixel Art games harness'
+    score: 74
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51048456
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/
+    title: I Built a Ruby Compiler
+    score: 74
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51053272
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
