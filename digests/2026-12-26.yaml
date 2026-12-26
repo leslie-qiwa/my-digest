@@ -1,10 +1,50 @@
 date: '2026-12-26'
-generated_at: 2026-12-26 08:02 UTC
+generated_at: 2026-12-26 10:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912
+    title: World's largest telescope dome perform its first half-turn
+    score: 127
+    comment_cnt: 60
+    comment_url: https://news.ycombinator.com/item?id=51051998
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/
+    title: Thin NbP wires outperform copper in computer chips
+    score: 81
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=51055742
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://thiesen.dev/posts/you-are-not-google/
+    title: You Are Not Google
+    score: 71
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=51057654
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://worksinprogress.co/issue/why-does-england-have-green-belts/
+    title: Why does England have green belts?
+    score: 49
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51052555
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.coryzue.com/writing/the-end-of-an-era/
     title: Goodbye, Indie Hacking
     score: 81
