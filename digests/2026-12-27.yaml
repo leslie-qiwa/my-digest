@@ -1,10 +1,30 @@
 date: '2026-12-27'
-generated_at: 2026-12-27 18:03 UTC
+generated_at: 2026-12-27 20:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
+    title: Pulling Up the Ladder, Locking Down the Future
+    score: 353
+    comment_cnt: 154
+    comment_url: https://news.ycombinator.com/item?id=51074546
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: http://chunkofcoal.com/posts/gpu-json/
+    title: 'JSON Huang: an algorithm for parsing JSON on GPUs'
+    score: 234
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51075712
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://epoch.ai/data-insights/nvidia-euv-capacity-share
     title: Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
     score: 187
