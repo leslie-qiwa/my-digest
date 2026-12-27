@@ -1,10 +1,40 @@
 date: '2026-12-27'
-generated_at: 2026-12-27 16:04 UTC
+generated_at: 2026-12-27 18:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://epoch.ai/data-insights/nvidia-euv-capacity-share
+    title: Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
+    score: 187
+    comment_cnt: 113
+    comment_url: https://news.ycombinator.com/item?id=51073598
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://stryker-mutator.io/docs/
+    title: What is mutation testing?
+    score: 74
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51071138
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/
+    title: Rust's LLM policy doesn't work
+    score: 26
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=51074176
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://eprint.iacr.org/2026/3595
     title: New Collision Attacks on SHA-512 (37- and 38-step practical collisions)
     score: 287
