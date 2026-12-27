@@ -1,0 +1,28 @@
+date: '2026-12-27'
+generated_at: 2026-12-27 00:01 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root
+    title: Proxmox VE flaw lets container console users run commands as root on the
+      host
+    score: 130
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=51063954
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://arslan.io/2026/12/25/embrace-the-suck/
+    title: Embrace the suck
+    score: 69
+    comment_cnt: 74
+    comment_url: https://news.ycombinator.com/item?id=51066780
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
