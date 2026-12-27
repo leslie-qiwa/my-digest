@@ -1,10 +1,80 @@
 date: '2026-12-27'
-generated_at: 2026-12-27 14:02 UTC
+generated_at: 2026-12-27 16:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://eprint.iacr.org/2026/3595
+    title: New Collision Attacks on SHA-512 (37- and 38-step practical collisions)
+    score: 287
+    comment_cnt: 87
+    comment_url: https://news.ycombinator.com/item?id=51072633
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51073273
+    title: 'Ask HN: What is your favorite deep, elegant, or beautiful explanation?'
+    score: 108
+    comment_cnt: 120
+    comment_url: https://news.ycombinator.com/item?id=51073273
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html
+    title: 'Intel GPU D270: Software Ready for Evolving AI Models'
+    score: 94
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51070459
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/
+    title: '"Goodbye, World " A funeral for coding'
+    score: 93
+    comment_cnt: 100
+    comment_url: https://news.ycombinator.com/item?id=51073170
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+    title: Dedicated Cryptanalysis Safeguards for Gemini
+    score: 63
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51074534
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/
+    title: Why you should still hire human engineers
+    score: 52
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=51073219
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51073954
+    title: 'Ask HN: What software is made by humans?'
+    score: 46
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51073954
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://asahilinux.org/2026/12/progress-report-7-4/
     title: Asahi Linux Progress Linux 7.4
     score: 157
