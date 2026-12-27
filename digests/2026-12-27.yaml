@@ -1,10 +1,40 @@
 date: '2026-12-27'
-generated_at: 2026-12-27 20:02 UTC
+generated_at: 2026-12-27 22:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.sciencedaily.com/releases/2026/12/261220230524.htm
+    title: New stool test detects 90% of colorectal cancer cases
+    score: 145
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=51076855
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027
+    title: Things AI won't do in 2027
+    score: 92
+    comment_cnt: 83
+    comment_url: https://news.ycombinator.com/item?id=51077159
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.keyspace.blog/p/the-anime-girl-protecting-websites
+    title: The anime girl blocking bots from websites
+    score: 61
+    comment_cnt: 71
+    comment_url: https://news.ycombinator.com/item?id=51077295
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
     title: Pulling Up the Ladder, Locking Down the Future
     score: 353
