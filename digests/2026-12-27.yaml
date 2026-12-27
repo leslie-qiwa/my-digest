@@ -1,10 +1,30 @@
 date: '2026-12-27'
-generated_at: 2026-12-27 12:03 UTC
+generated_at: 2026-12-27 14:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://asahilinux.org/2026/12/progress-report-7-4/
+    title: Asahi Linux Progress Linux 7.4
+    score: 157
+    comment_cnt: 67
+    comment_url: https://news.ycombinator.com/item?id=51072336
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/
+    title: Reflections on Gandhi (1949)
+    score: 64
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=51067022
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.nippon.com/en/articles/-/58275
     title: Japan's word of the year is 'gyurareru', a term for losing your job to
       AI
