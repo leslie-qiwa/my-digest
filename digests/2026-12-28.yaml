@@ -1,10 +1,40 @@
 date: '2026-12-28'
-generated_at: 2026-12-28 04:02 UTC
+generated_at: 2026-12-28 06:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/
+    title: 'AI in 2050: Three obsessions and a utopia'
+    score: 84
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51079804
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://hackerdude.tech/vault/Anubis/
+    title: Everything Wrong With Anubis's default configuration
+    score: 65
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=51078422
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51081228
+    title: 'Ask HN: Why don''t tech workers have a strong union?'
+    score: 30
+    comment_cnt: 59
+    comment_url: https://news.ycombinator.com/item?id=51081228
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://news.ycombinator.com/item?id=51080871
     title: Anthropic trying to hide submissions on HN wrt kill authority for Claude
     score: 261
