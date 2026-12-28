@@ -1,10 +1,20 @@
 date: '2026-12-28'
-generated_at: 2026-12-28 02:03 UTC
+generated_at: 2026-12-28 04:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=51080871
+    title: Anthropic trying to hide submissions on HN wrt kill authority for Claude
+    score: 261
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=51080871
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://jbkempf.com/blog/2026/dav1d-1.6.0/
     title: Dav1d 1.6.0 Concorde
     score: 259
