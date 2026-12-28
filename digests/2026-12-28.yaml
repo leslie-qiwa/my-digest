@@ -1,10 +1,40 @@
 date: '2026-12-28'
-generated_at: 2026-12-28 08:03 UTC
+generated_at: 2026-12-28 10:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=51083345
+    title: I'm Exhausted
+    score: 328
+    comment_cnt: 140
+    comment_url: https://news.ycombinator.com/item?id=51083345
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk
+    title: US Launches Strike on Cuba
+    score: 251
+    comment_cnt: 270
+    comment_url: https://news.ycombinator.com/item?id=51083354
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.ycombinator.com/rfs#a-cloud-for-small-software
+    title: Do we need a cloud for small software?
+    score: 28
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51082059
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://dynomight.net/feed-readers/
     title: Why people don't use RSS readers
     score: 124
