@@ -1,10 +1,41 @@
 date: '2026-12-28'
-generated_at: 2026-12-28 14:03 UTC
+generated_at: 2026-12-28 16:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.sciencedaily.com/releases/2026/12/261220203223.htm
+    title: Scientists found the missing nutrients bees need, boosting colonies up
+      to 15x
+    score: 206
+    comment_cnt: 63
+    comment_url: https://news.ycombinator.com/item?id=51085572
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/
+    title: Why you can't get into big marathons anymore
+    score: 24
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51088841
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51088098
+    title: 'Ask HN: What''s your optimistic take on Software Engineering going forward?'
+    score: 23
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=51088098
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://obryant.dev/p/little-software-factory/
     title: My Little Software Factory
     score: 118
