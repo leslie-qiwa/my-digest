@@ -1,10 +1,40 @@
 date: '2026-12-28'
-generated_at: 2026-12-28 18:04 UTC
+generated_at: 2026-12-28 20:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://github.com/fournarin/claymation
+    title: Claymation with Three.js
+    score: 342
+    comment_cnt: 74
+    comment_url: https://news.ycombinator.com/item?id=51090336
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://lava.security/blog/ansible-galaxy-compromise
+    title: Major breach of Ansible's official registry
+    score: 228
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=51090466
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban
+    title: Geoffrey Hinton wants open weights banned
+    score: 147
+    comment_cnt: 226
+    comment_url: https://news.ycombinator.com/item?id=51090253
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.openssh.org/releasenotes.html
     title: OpenSSH 10.7
     score: 345
