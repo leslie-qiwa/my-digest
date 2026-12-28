@@ -1,10 +1,40 @@
 date: '2026-12-28'
-generated_at: 2026-12-28 12:03 UTC
+generated_at: 2026-12-28 14:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://obryant.dev/p/little-software-factory/
+    title: My Little Software Factory
+    score: 118
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51080911
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://alexandershov.github.io/playing-chess-with-astra-and-fable/
+    title: Playing Chess with Astra and Fable
+    score: 109
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=51083908
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://kerrick.blog/articles/2026/open-source-is-broken/
+    title: Open Source Is Broken
+    score: 48
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51079836
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://arxiv.org/abs/2612.32252
     title: Researchers use RH lean formalization to leap frog Qwens's math abilities
     score: 124
