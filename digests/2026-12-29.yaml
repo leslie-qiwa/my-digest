@@ -1,10 +1,31 @@
 date: '2026-12-29'
-generated_at: 2026-12-29 04:03 UTC
+generated_at: 2026-12-29 06:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://emeraldbook.org/news/dec-2526-2/
+    title: 'Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go
+      Rogue'
+    score: 178
+    comment_cnt: 94
+    comment_url: https://news.ycombinator.com/item?id=51098769
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.yanirnulman.com/humane
+    title: Humane
+    score: 131
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51097400
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
     title: Removing a fraud prevention test from Claude
     score: 127
