@@ -1,10 +1,40 @@
 date: '2026-12-29'
-generated_at: 2026-12-29 06:01 UTC
+generated_at: 2026-12-29 08:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/
+    title: Linux man-pages are no longer maintained due to lack of funding
+    score: 758
+    comment_cnt: 360
+    comment_url: https://news.ycombinator.com/item?id=51093501
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://openuncensored.com
+    title: OpenRouter for Uncensored Models
+    score: 176
+    comment_cnt: 80
+    comment_url: https://news.ycombinator.com/item?id=51097527
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/
+    title: A rare look inside the shuttered San Francisco Centre mall
+    score: 68
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51098444
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://emeraldbook.org/news/dec-2526-2/
     title: 'Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go
       Rogue'
