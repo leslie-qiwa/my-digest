@@ -1,10 +1,71 @@
 date: '2026-12-29'
-generated_at: 2026-12-29 08:03 UTC
+generated_at: 2026-12-29 14:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm
+    title: The recovery of the Morris Worm's original source code, after 38 years
+    score: 291
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=51095312
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html
+    title: Sony updates PlayStation privacy policy with AI rules users can't opt out
+      of
+    score: 264
+    comment_cnt: 158
+    comment_url: https://news.ycombinator.com/item?id=51102198
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+    title: Anthropic removes Claude feature that silently scanned your devices
+    score: 206
+    comment_cnt: 79
+    comment_url: https://news.ycombinator.com/item?id=51101985
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/
+    title: Gratitude in the Time of Private Equity
+    score: 124
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=51098599
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123
+    title: rm -rf /usr (2011)
+    score: 122
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51099356
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed
+    title: UK jobs being 'devoured' by AI
+    score: 56
+    comment_cnt: 85
+    comment_url: https://news.ycombinator.com/item?id=51101734
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/
     title: Linux man-pages are no longer maintained due to lack of funding
     score: 758
