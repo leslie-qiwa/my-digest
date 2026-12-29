@@ -1,10 +1,31 @@
 date: '2026-12-29'
-generated_at: 2026-12-29 00:03 UTC
+generated_at: 2026-12-29 02:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.petervijeh.com/projects/cuba-strike
+    title: New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba
+      strike
+    score: 155
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=51095595
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://moritz.so/thoughts/hollywood-might-be-doomed/
+    title: Hollywood Might Be Doomed
+    score: 42
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=51094853
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://de-claude.net/
     title: Time to DeClaude
     score: 900
