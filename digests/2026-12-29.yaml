@@ -1,0 +1,87 @@
+date: '2026-12-29'
+generated_at: 2026-12-29 00:03 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://de-claude.net/
+    title: Time to DeClaude
+    score: 900
+    comment_cnt: 194
+    comment_url: https://news.ycombinator.com/item?id=51093837
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/LayoutXML/Umber-Finch-check
+    title: Check if Claude's trojan ran on your device
+    score: 522
+    comment_cnt: 165
+    comment_url: https://news.ycombinator.com/item?id=51093851
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/
+    title: 'A SpaceX Odyssey: Hacking the Starlink User Terminal'
+    score: 273
+    comment_cnt: 62
+    comment_url: https://news.ycombinator.com/item?id=51086990
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51092820
+    title: 'Tell HN: I am still not convinced'
+    score: 247
+    comment_cnt: 200
+    comment_url: https://news.ycombinator.com/item?id=51092820
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://publicdomainreview.org/features/entering-the-public-domain/2027/
+    title: What will enter the public domain in 2027?
+    score: 236
+    comment_cnt: 62
+    comment_url: https://news.ycombinator.com/item?id=51092981
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
+    title: The Mind of a DeepSeek Engineer
+    score: 219
+    comment_cnt: 102
+    comment_url: https://news.ycombinator.com/item?id=51093131
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875
+    title: Mosquito biting preferences at a large music festival
+    score: 95
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=51092939
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://foal.neocities.org/post/llm_programming
+    title: Why is everyone excited to be unemployed?
+    score: 71
+    comment_cnt: 91
+    comment_url: https://news.ycombinator.com/item?id=51092087
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
