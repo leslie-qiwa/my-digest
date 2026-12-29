@@ -1,10 +1,72 @@
 date: '2026-12-29'
-generated_at: 2026-12-29 14:04 UTC
+generated_at: 2026-12-29 18:07 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html
+    title: Times the US military tried to shoot down the planet Venus
+    score: 239
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51101836
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://github.com/simeronAI/marlin
+    title: Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
+    score: 186
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=51105330
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html
+    title: Be careful, you cannot trust vibe coded projects even if they are open
+      source
+    score: 154
+    comment_cnt: 116
+    comment_url: https://news.ycombinator.com/item?id=51104927
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://kantiai.com/
+    title: 'Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model'
+    score: 133
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=51104266
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg
+    title: 'The future of electronics is European: A sovereign factory in Hamburg
+      [video]'
+    score: 105
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=51097384
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51103021
+    title: 'Ask HN: Why Build a Software Factory?'
+    score: 47
+    comment_cnt: 78
+    comment_url: https://news.ycombinator.com/item?id=51103021
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm
     title: The recovery of the Morris Worm's original source code, after 38 years
     score: 291
