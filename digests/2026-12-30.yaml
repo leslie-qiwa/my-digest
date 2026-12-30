@@ -1,10 +1,80 @@
 date: '2026-12-30'
-generated_at: 2026-12-30 18:05 UTC
+generated_at: 2026-12-30 22:07 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.jonathanlhuang.com/llms/
+    title: How LLMs work, an intuitive and visual guide
+    score: 518
+    comment_cnt: 100
+    comment_url: https://news.ycombinator.com/item?id=51120884
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://chuck.is/usb-c/
+    title: Down the USB-C rabbit hole
+    score: 240
+    comment_cnt: 139
+    comment_url: https://news.ycombinator.com/item?id=51121362
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline
+    title: IBM ends U.S. visa sponsorship for most positions in its consulting division
+    score: 230
+    comment_cnt: 174
+    comment_url: https://news.ycombinator.com/item?id=51121758
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html
+    title: RSS is the best social media network/platform/protocol, here's why
+    score: 172
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=51123718
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.natesilver.net/p/nobody-asked-for-this-ai-future
+    title: Nobody asked for this AI future
+    score: 109
+    comment_cnt: 72
+    comment_url: https://news.ycombinator.com/item?id=51123733
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/
+    title: Debunking the cats vs. snakes response time myth
+    score: 88
+    comment_cnt: 69
+    comment_url: https://news.ycombinator.com/item?id=51119282
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51122670
+    title: 'Ask HN: Which Linux distros are your favs?'
+    score: 29
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51122670
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://arxiv.org/abs/2612.42643
     title: A fast, formally verified, and trustworthy Wasm compiler
     score: 173
