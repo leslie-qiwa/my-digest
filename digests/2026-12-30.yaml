@@ -1,10 +1,41 @@
 date: '2026-12-30'
-generated_at: 2026-12-30 08:04 UTC
+generated_at: 2026-12-30 14:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c
+    title: Japan engineer behind QR code drew inspiration from Go board games with
+      father
+    score: 346
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=51106581
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://trinkle23897.github.io/beating-neural-nets/
+    title: Beating Neural Nets with Code
+    score: 172
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=51115249
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.adriankrebs.ch/blog/holiday-shutdowns/
+    title: 'Show HN: Websites that closed for the holidays for security reasons'
+    score: 122
+    comment_cnt: 76
+    comment_url: https://news.ycombinator.com/item?id=51117176
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://garymarcus.substack.com/p/anthropic-has-lost-the-plot
     title: Anthropic has lost the plot
     score: 194
