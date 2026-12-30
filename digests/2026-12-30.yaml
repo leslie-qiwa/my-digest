@@ -1,10 +1,30 @@
 date: '2026-12-30'
-generated_at: 2026-12-30 14:05 UTC
+generated_at: 2026-12-30 16:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/
+    title: Beating Super Mario Bros. In Under 1 Minute
+    score: 102
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51114644
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/
+    title: The end of coding, and the beginning of doing
+    score: 44
+    comment_cnt: 61
+    comment_url: https://news.ycombinator.com/item?id=51118354
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c
     title: Japan engineer behind QR code drew inspiration from Go board games with
       father
