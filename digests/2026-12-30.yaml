@@ -1,0 +1,57 @@
+date: '2026-12-30'
+generated_at: 2026-12-30 02:06 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/
+    title: Why is everyone making the same game?
+    score: 292
+    comment_cnt: 213
+    comment_url: https://news.ycombinator.com/item?id=51110905
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal
+    title: We have forgotten that privacy is a means, not a goal [video]
+    score: 151
+    comment_cnt: 74
+    comment_url: https://news.ycombinator.com/item?id=51108394
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://en.wikipedia.org/wiki/Terry_A._Davis
+    title: Terry A. Davis
+    score: 126
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=51102346
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://mitchellgiesting.substack.com/p/why-the-city-that-works-stopped-working
+    title: 'Portland, OR: Why "the city that works" stopped working'
+    score: 36
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51098008
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://burkeholland.github.io/posts/im-done-with-software/
+    title: I'm Done with Software
+    score: 34
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=51109908
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
