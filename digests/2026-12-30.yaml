@@ -1,10 +1,40 @@
 date: '2026-12-30'
-generated_at: 2026-12-30 02:06 UTC
+generated_at: 2026-12-30 04:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers
+    title: The next wave of software innovation will come from removing layers
+    score: 155
+    comment_cnt: 72
+    comment_url: https://news.ycombinator.com/item?id=51105149
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html
+    title: ChatGPT is not your friend
+    score: 116
+    comment_cnt: 127
+    comment_url: https://news.ycombinator.com/item?id=51112813
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://boppreh.com/strings
+    title: String operations are evil
+    score: 106
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=51110347
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/
     title: Why is everyone making the same game?
     score: 292
