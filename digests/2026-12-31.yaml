@@ -1,10 +1,31 @@
 date: '2026-12-31'
-generated_at: 2026-12-31 10:05 UTC
+generated_at: 2026-12-31 12:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://github.com/DavidBellamy/claude-sift-beacon-evidence
+    title: Claude Sift Beacon Evidence
+    score: 405
+    comment_cnt: 158
+    comment_url: https://news.ycombinator.com/item?id=51130170
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite
+    title: Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated
+      hate
+    score: 177
+    comment_cnt: 138
+    comment_url: https://news.ycombinator.com/item?id=51130327
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://symbolic.software/blog/2026-12-30-whatsapp/
     title: WhatsApp's metadata collection undermines end-to-end encryption
     score: 195
