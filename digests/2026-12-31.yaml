@@ -1,10 +1,40 @@
 date: '2026-12-31'
-generated_at: 2026-12-31 04:05 UTC
+generated_at: 2026-12-31 08:05 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blog.ofdisorder.de/blogs/006.html
+    title: Why I love Julia
+    score: 142
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=51116563
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://galshaya.com/sci-fi
+    title: We live in a poorly written sci-fi movie
+    score: 122
+    comment_cnt: 63
+    comment_url: https://news.ycombinator.com/item?id=51128534
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://rgsilva.com/blog/ps2-nt/
+    title: Running Windows NT on a PlayStation 2
+    score: 83
+    comment_cnt: 60
+    comment_url: https://news.ycombinator.com/item?id=51125610
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html
     title: Vegetables are now half as nutritious than 60 years ago
     score: 227
