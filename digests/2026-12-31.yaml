@@ -1,0 +1,68 @@
+date: '2026-12-31'
+generated_at: 2026-12-31 02:06 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color
+    title: 'Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color
+      [video]'
+    score: 181
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=51118740
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html
+    title: Cryptography's Main-Character-Syndrome Problem
+    score: 142
+    comment_cnt: 75
+    comment_url: https://news.ycombinator.com/item?id=51125003
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/
+    title: Hollowing out the entirety of society and economy
+    score: 121
+    comment_cnt: 67
+    comment_url: https://news.ycombinator.com/item?id=51121966
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.tgk.dev/
+    title: Terminal Graphics Kit
+    score: 114
+    comment_cnt: 59
+    comment_url: https://news.ycombinator.com/item?id=51123381
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://massr.net/maths/two-synthetic-rh/
+    title: Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean
+    score: 92
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51123175
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://spectrum.ieee.org/moon-radio-spectrum
+    title: Who gets the moon's radio spectrum?
+    score: 76
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51119713
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
