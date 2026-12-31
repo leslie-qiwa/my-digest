@@ -1,10 +1,71 @@
 date: '2026-12-31'
-generated_at: 2026-12-31 14:04 UTC
+generated_at: 2026-12-31 16:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
+    title: ChatGPT Desktop uploads local code with training and analytics off
+    score: 249
+    comment_cnt: 95
+    comment_url: https://news.ycombinator.com/item?id=51133672
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51131916
+    title: 4chan has now banned real pornography site-wide
+    score: 238
+    comment_cnt: 314
+    comment_url: https://news.ycombinator.com/item?id=51131916
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://f-droid.org/packages/org.chromium.chrome.fdroid/
+    title: Chromium, The open-source web browser Google Chrome is built from, is in
+      F-Droid
+    score: 172
+    comment_cnt: 55
+    comment_url: https://news.ycombinator.com/item?id=51129807
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging
+    title: California outlaws free AI tools that won't tag your pictures
+    score: 165
+    comment_cnt: 77
+    comment_url: https://news.ycombinator.com/item?id=51129875
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://stopartex.com/ttps
+    title: ARTEX attacks and how to stop them
+    score: 113
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=51130541
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://ghuntley.com/quine/
+    title: 9,502 programming languages in one self-reproducing loop
+    score: 73
+    comment_cnt: 57
+    comment_url: https://news.ycombinator.com/item?id=51132740
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://news.ycombinator.com/item?id=51130763
     title: 'Tell HN: Happy New Year'
     score: 296
