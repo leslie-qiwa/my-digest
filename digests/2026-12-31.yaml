@@ -1,10 +1,60 @@
 date: '2026-12-31'
-generated_at: 2026-12-31 16:04 UTC
+generated_at: 2026-12-31 18:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html
+    title: US enacts first law banning prediction market contracts tied to war, terrorism
+    score: 173
+    comment_cnt: 121
+    comment_url: https://news.ycombinator.com/item?id=51133483
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/
+    title: '"Good Enough" Local Inference on Mac'
+    score: 138
+    comment_cnt: 89
+    comment_url: https://news.ycombinator.com/item?id=51132881
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/
+    title: OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History
+    score: 134
+    comment_cnt: 138
+    comment_url: https://news.ycombinator.com/item?id=51133791
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://leejo.github.io/2026/12/31/liability/
+    title: Maybe We're All a Bit Liable?
+    score: 81
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51132243
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/
+    title: Titanium Cutting Boards Tested – Worst for Knife Dulling
+    score: 26
+    comment_cnt: 60
+    comment_url: https://news.ycombinator.com/item?id=51133761
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
     title: ChatGPT Desktop uploads local code with training and analytics off
     score: 249
