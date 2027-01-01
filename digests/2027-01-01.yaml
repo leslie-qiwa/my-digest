@@ -1,10 +1,51 @@
 date: '2027-01-01'
-generated_at: 2027-01-01 10:03 UTC
+generated_at: 2027-01-01 12:04 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/
+    title: Dow dumped record amount of likely cancer-causing toxin into Mississippi
+      River
+    score: 226
+    comment_cnt: 66
+    comment_url: https://news.ycombinator.com/item?id=51143406
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://historyproblems.com/about
+    title: Open Problems in History
+    score: 180
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51139625
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/
+    title: Keeping SSH keys off my laptop
+    score: 140
+    comment_cnt: 50
+    comment_url: https://news.ycombinator.com/item?id=51141224
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://juliptic.github.io/posts/2026/12/welp/
+    title: Welp, my thesis problem is probably solved now
+    score: 61
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51144680
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://github.com/openai/codex/issues/71902
     title: Codex Desktop sends raw Git diffs to analytics with analytics disabled
     score: 245
