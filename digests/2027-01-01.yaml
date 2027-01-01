@@ -1,10 +1,20 @@
 date: '2027-01-01'
-generated_at: 2027-01-01 16:02 UTC
+generated_at: 2027-01-01 18:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/
+    title: My ears are getting worse and disk space is getting more expensive
+    score: 50
+    comment_cnt: 53
+    comment_url: https://news.ycombinator.com/item?id=51146258
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home
     title: A toy phone sold on Amazon had a hidden program in it to check in and send
       texts
