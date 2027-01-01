@@ -1,10 +1,40 @@
 date: '2027-01-01'
-generated_at: 2027-01-01 20:02 UTC
+generated_at: 2027-01-01 22:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
+    title: Newer Claude seems more willing to implement user tracking
+    score: 208
+    comment_cnt: 67
+    comment_url: https://news.ycombinator.com/item?id=51148557
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://ooopsie.dev/
+    title: 'Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer'
+    score: 63
+    comment_cnt: 81
+    comment_url: https://news.ycombinator.com/item?id=51146566
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51149801
+    title: 'Ask HN: Print Magazines Worth Supporting?'
+    score: 33
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51149801
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://microsoft.github.io/TRELLIS.3/
     title: TRELLIS.3
     score: 315
