@@ -1,10 +1,20 @@
 date: '2027-01-01'
-generated_at: 2027-01-01 12:04 UTC
+generated_at: 2027-01-01 14:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://news.ycombinator.com/item?id=51146328
+    title: 'Ask HN: What career will you switch to when AI replaces developers?'
+    score: 36
+    comment_cnt: 75
+    comment_url: https://news.ycombinator.com/item?id=51146328
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/
     title: Dow dumped record amount of likely cancer-causing toxin into Mississippi
       River
