@@ -1,10 +1,20 @@
 date: '2027-01-01'
-generated_at: 2027-01-01 02:04 UTC
+generated_at: 2027-01-01 06:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://nimony.org/version_6_0_0.html
+    title: Nimony 6.0.0 – The final evolution of Nim
+    score: 159
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51135159
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
     title: Performance Prompts
     score: 315
