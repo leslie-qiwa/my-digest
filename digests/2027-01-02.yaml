@@ -1,10 +1,30 @@
 date: '2027-01-02'
-generated_at: 2027-01-02 02:03 UTC
+generated_at: 2027-01-02 04:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/
+    title: The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader
+    score: 176
+    comment_cnt: 58
+    comment_url: https://news.ycombinator.com/item?id=51151577
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.petervijeh.com/projects/iran-strike
+    title: 174 new Polymarket accounts bet 18.6x normal before the Iran strike
+    score: 148
+    comment_cnt: 64
+    comment_url: https://news.ycombinator.com/item?id=51155182
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://shellzine.net/chongqing-on-cyberpunk-35mm/
     title: Chongqing on Cyberpunk 35mm
     score: 207
