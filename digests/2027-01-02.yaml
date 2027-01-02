@@ -1,0 +1,27 @@
+date: '2027-01-02'
+generated_at: 2027-01-02 00:01 UTC
+feeds:
+- id: hackernews-top
+  label: Hacker News Hot Discussions
+  provider: hn_algolia
+  items:
+  - url: https://vitez.me/functor-applicative-monad
+    title: Functor, Applicative, Monad
+    score: 93
+    comment_cnt: 51
+    comment_url: https://news.ycombinator.com/item?id=51148099
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://news.ycombinator.com/item?id=51150910
+    title: 'Tell HN: Cloudflare took our platform offline over one customer''s phishing'
+    score: 92
+    comment_cnt: 62
+    comment_url: https://news.ycombinator.com/item?id=51150910
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
