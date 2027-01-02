@@ -1,10 +1,20 @@
 date: '2027-01-02'
-generated_at: 2027-01-02 08:02 UTC
+generated_at: 2027-01-02 10:02 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1
+    title: 'Blood language: More sweat and tears than proper benchmarking'
+    score: 183
+    comment_cnt: 80
+    comment_url: https://news.ycombinator.com/item?id=51156787
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://news.ycombinator.com/item?id=51144935
     title: 'Ask HN: What hidden gems did you ship in 2026?'
     score: 163
