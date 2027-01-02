@@ -1,10 +1,40 @@
 date: '2027-01-02'
-generated_at: 2027-01-02 00:01 UTC
+generated_at: 2027-01-02 02:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://shellzine.net/chongqing-on-cyberpunk-35mm/
+    title: Chongqing on Cyberpunk 35mm
+    score: 207
+    comment_cnt: 54
+    comment_url: https://news.ycombinator.com/item?id=51148479
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/
+    title: Is there anything left in the dream of cold fusion?
+    score: 63
+    comment_cnt: 93
+    comment_url: https://news.ycombinator.com/item?id=51153027
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://etbe.coker.com.au/2027/01/01/6k-monitors/
+    title: 6K Monitors
+    score: 53
+    comment_cnt: 65
+    comment_url: https://news.ycombinator.com/item?id=51148415
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://vitez.me/functor-applicative-monad
     title: Functor, Applicative, Monad
     score: 93
