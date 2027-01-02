@@ -1,10 +1,20 @@
 date: '2027-01-02'
-generated_at: 2027-01-02 04:03 UTC
+generated_at: 2027-01-02 06:01 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://simonwillison.net/2027/Jan/1/2026-in-llms/
+    title: '2026 in LLMs: The year of tools in a loop'
+    score: 146
+    comment_cnt: 70
+    comment_url: https://news.ycombinator.com/item?id=51154827
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/
     title: The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader
     score: 176
