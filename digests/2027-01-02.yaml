@@ -1,10 +1,41 @@
 date: '2027-01-02'
-generated_at: 2027-01-02 14:02 UTC
+generated_at: 2027-01-02 16:03 UTC
 feeds:
 - id: hackernews-top
   label: Hacker News Hot Discussions
   provider: hn_algolia
   items:
+  - url: https://arxiv.org/abs/2612.49265
+    title: Detecting speech without AI in just 18 KiB of C
+    score: 282
+    comment_cnt: 52
+    comment_url: https://news.ycombinator.com/item?id=51152038
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://font.subf.dev/?v=8
+    title: 'Maple Mono 8: open-source rounded monospace font with variable weight'
+    score: 187
+    comment_cnt: 56
+    comment_url: https://news.ycombinator.com/item?id=51157653
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
+  - url: https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15
+    title: Greece becomes first EU country to ban social media for children under
+      15
+    score: 132
+    comment_cnt: 106
+    comment_url: https://news.ycombinator.com/item?id=51159760
+    source: Hacker News Hot Discussions
+    tags: []
+    summary_zh: ''
+    content_file: ''
+    summary: ''
   - url: https://spacexsi.com/legal/terms-of-service
     title: Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your
       Work
